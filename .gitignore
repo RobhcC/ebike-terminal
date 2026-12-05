@@ -1,0 +1,24 @@
+# 本地设计文档（含作者信息，不随仓库公开）
+docs/
+
+# Trae 截图缓存
+.screenshots/
+
+# Keil MDK 构建产物与本地配置
+Firmware/OUTPUT/*
+!Firmware/OUTPUT/.gitkeep
+Firmware/DebugConfig/
+*.uvoptx
+*.uvguix.*
+*.axf
+*.hex
+*.o
+*.crf
+*.d
+*.lst
+*.map
+*.lnp
+*.dep
+*.htm
+*.build_log.htm
+build.log
