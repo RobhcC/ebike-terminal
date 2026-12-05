@@ -93,10 +93,17 @@
 2. 计算各点相对均值的位移，求标准差 σ 与最大值 d_max
 3. 取 `D_thr = max(3σ, d_max) × 1.2`，且不小于 5 m
 
+## 硬件设计
+
+`hardware/` 是配套的转接板设计：核心板与各模块通过排母插接，板上集成 3.3 V 稳压（AMS1117-3.3）、I²C 上拉电阻、按键与电源/报警指示灯。
+
+- KiCad 10 工程：`hardware/EbikeTerminal.kicad_pro`（原理图 `.kicad_sch`、PCB `.kicad_pcb`）
+- 制造文件：`hardware/gerber/`（Gerber、钻孔、贴片坐标）与 `hardware/bom.csv`
+- 图纸：`hardware/EbikeTerminal-schematic.pdf`、`hardware/EbikeTerminal-pcb.pdf`
+
 ## 目录结构
 
 ```
-docs/                    方案设计文档
 Firmware/
   USER/                  main.c、stm32f10x_it.c、board.h（引脚与外设配置）
   APP/                   state.c（状态机）、detect.c（IMU 判定与位移确认）、uplink.c（预留上报打包）
@@ -104,6 +111,7 @@ Firmware/
   LIB/                   STM32F10x 标准外设库与 CMSIS
   tools/gen_font.ps1     OLED 中文字库生成脚本
   EbikeTerminal.uvprojx  Keil 工程
+hardware/                转接板 KiCad 工程、Gerber、BOM 与图纸
 ```
 
 ## 开发注意事项
