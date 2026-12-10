@@ -2,7 +2,7 @@
 	(version 20250114)
 	(generator "eeschema")
 	(generator_version "9.0")
-	(uuid "56f6d336-275c-42a5-99c4-17f49965c954")
+	(uuid "3eed58be-7ef8-414c-89e1-407e72725555")
 	(paper "A3")
 	(title_block
 		(title "基于GNSS与IMU的电动自行车异常移动定位报警终端 - 下位机底板")
@@ -3721,17 +3721,17 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x20")
-		(at 80.01 105.41 0)
+		(at 80.01 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "dbb359c4-c799-455c-9a33-444a954393a4")
+		(uuid "5bc39dfc-c7e7-4e8b-97d9-f2ec1e378d4d")
 		(property
 			"Reference"
 			"J1"
-			(at 80.01 102.87 0)
+			(at 80.01 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3742,7 +3742,7 @@
 		(property
 			"Value"
 			"BluePill_A"
-			(at 80.01 107.95 0)
+			(at 80.01 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3753,7 +3753,7 @@
 		(property
 			"Footprint"
 			"Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"
-			(at 80.01 105.41 0)
+			(at 80.01 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3765,7 +3765,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 80.01 105.41 0)
+			(at 80.01 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3777,7 +3777,19 @@
 		(property
 			"Description"
 			"STM32F103C8T6 核心板 排母 A 排（VBAT..GND）"
-			(at 80.01 105.41 0)
+			(at 80.01 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2905423"
+			(at 80.01 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3788,89 +3800,89 @@
 		)
 		(pin
 			"1"
-			(uuid "2a864a3f-61d5-46f7-a627-a2ab49b5c811")
+			(uuid "1737ade0-4502-47ab-bf4b-2782d47f7133")
 		)
 		(pin
 			"2"
-			(uuid "cd6141a6-ec07-4ba4-bc79-7b0eb537df17")
+			(uuid "15275425-0c78-41e7-8a40-c63e900c74f8")
 		)
 		(pin
 			"3"
-			(uuid "a3d8033b-68d6-4adc-ae66-a80f9280b6ab")
+			(uuid "3be60eb0-5b3a-4bbb-a120-1c1e7d408b25")
 		)
 		(pin
 			"4"
-			(uuid "e5d4ac44-1b85-4c36-b72c-92fe9d05f822")
+			(uuid "a998421b-3a3f-4b1f-b029-a568f34da2b6")
 		)
 		(pin
 			"5"
-			(uuid "208bbe33-f94e-46c0-8797-2602814169ef")
+			(uuid "5b35002b-551d-4789-bad7-629ce087af11")
 		)
 		(pin
 			"6"
-			(uuid "73016d6a-65b8-47cd-b6c0-b4ef3101a7de")
+			(uuid "6b13584f-34ba-4d00-bf66-3dadf6adb8a5")
 		)
 		(pin
 			"7"
-			(uuid "9a3abe1f-2852-4d50-ba20-0c25265636be")
+			(uuid "74305abf-a205-4d1d-959e-3889821224d7")
 		)
 		(pin
 			"8"
-			(uuid "c689bbfb-be46-4bf0-b114-6416db502c16")
+			(uuid "b88f754c-461e-46b0-b980-cbaab5fb3ace")
 		)
 		(pin
 			"9"
-			(uuid "e0370c1a-08a2-4bd7-957f-a278a9923b1c")
+			(uuid "76e107ac-103a-4be5-a2d0-df4fbd75b07f")
 		)
 		(pin
 			"10"
-			(uuid "5160ed05-12c2-4cc6-b09a-2e060dd8565c")
+			(uuid "10b78947-6d57-45e1-82d1-d15dba79e35b")
 		)
 		(pin
 			"11"
-			(uuid "c4deaa41-aa4b-4ec5-ade8-978815d8f543")
+			(uuid "1c414289-4075-4a86-89f9-b273c6d5a865")
 		)
 		(pin
 			"12"
-			(uuid "6666ad6b-6930-4af0-aa9d-23a4a275c528")
+			(uuid "37a6128e-7506-491d-8562-75eee8edc4fd")
 		)
 		(pin
 			"13"
-			(uuid "a7f2bf04-725d-4209-ace1-e188d108e3c6")
+			(uuid "8fa9a445-3b61-45e1-81c0-a342e1d7b400")
 		)
 		(pin
 			"14"
-			(uuid "7d4d282e-43de-4427-b7ab-ec324ea38c42")
+			(uuid "c2e9d287-19b3-4c92-a4cd-61c05093d9c6")
 		)
 		(pin
 			"15"
-			(uuid "5d95a7c4-c6d8-429d-adc8-dda7e4676673")
+			(uuid "596f840e-c0f2-47c9-97b3-e0549baa36f9")
 		)
 		(pin
 			"16"
-			(uuid "3b8dc5b1-c67f-4ab3-9ceb-e8eb14e9ae16")
+			(uuid "f95595af-c005-49b4-9c42-8d69e371b146")
 		)
 		(pin
 			"17"
-			(uuid "37225efa-d3ed-4b7a-b7c7-fb2ab8cd7790")
+			(uuid "61c80d8a-f144-46fa-834c-b40f6b6d4703")
 		)
 		(pin
 			"18"
-			(uuid "b7c1e89d-88f3-4e7a-83df-b4112695ffdc")
+			(uuid "601e01f1-7b93-427f-9ab2-a0f422b99c9b")
 		)
 		(pin
 			"19"
-			(uuid "4b92c113-7a61-4f07-a38b-46d67e8e26d6")
+			(uuid "50c229c1-bd93-4e4c-a953-3a3851cab3c4")
 		)
 		(pin
 			"20"
-			(uuid "486d46a2-7280-43a7-8dc9-41859311e073")
+			(uuid "86fba057-ec06-4b3c-84d3-1487a25269f0")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "J1")
 					(unit 1)
 				)
@@ -3879,17 +3891,17 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x20")
-		(at 199.39 105.41 0)
+		(at 199.39 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "cee791ee-1404-4488-9f01-b480dd13f5fa")
+		(uuid "39c53264-4cee-415a-9cc2-e79dfd41e7e2")
 		(property
 			"Reference"
 			"J2"
-			(at 199.39 102.87 0)
+			(at 199.39 97.79 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3900,7 +3912,7 @@
 		(property
 			"Value"
 			"BluePill_B"
-			(at 199.39 107.95 0)
+			(at 199.39 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3911,7 +3923,7 @@
 		(property
 			"Footprint"
 			"Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"
-			(at 199.39 105.41 0)
+			(at 199.39 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3923,7 +3935,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 199.39 105.41 0)
+			(at 199.39 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3935,7 +3947,19 @@
 		(property
 			"Description"
 			"STM32F103C8T6 核心板 排母 B 排（3V3..PB12）"
-			(at 199.39 105.41 0)
+			(at 199.39 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2905423"
+			(at 199.39 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3946,89 +3970,89 @@
 		)
 		(pin
 			"1"
-			(uuid "c94d5828-d836-4c07-ab39-48fb9034e9a1")
+			(uuid "bd2bfc4a-4024-40a8-9fb2-cf1bbd398b23")
 		)
 		(pin
 			"2"
-			(uuid "7216ea0a-d28a-45a5-9594-5df924686e8d")
+			(uuid "4450b63f-4633-410c-8b64-3baf4a4e29b6")
 		)
 		(pin
 			"3"
-			(uuid "35e57f00-8982-4864-8fca-d296534ecf24")
+			(uuid "01436b2f-255a-45d2-be6d-472636469a7e")
 		)
 		(pin
 			"4"
-			(uuid "6b21a49b-ae83-4ff3-8aa6-746f157a3420")
+			(uuid "7a23e308-05e9-4a71-bdb5-62892ee45d1f")
 		)
 		(pin
 			"5"
-			(uuid "b49a0af1-900f-4402-94b3-fcf47a39b324")
+			(uuid "e2be7cca-0961-4107-b8ae-1246ad5873e1")
 		)
 		(pin
 			"6"
-			(uuid "b6d7051c-3bbd-46f3-9670-921d0db057fc")
+			(uuid "5e8254d4-42d4-4394-9905-f794f9bb39e8")
 		)
 		(pin
 			"7"
-			(uuid "62849152-e8a5-4dfe-baa2-2fdfcc4e69b6")
+			(uuid "ea316512-a56d-4c24-9215-6117cf2753ff")
 		)
 		(pin
 			"8"
-			(uuid "dc19c197-32a2-4a9c-8cb3-e09154011378")
+			(uuid "21202513-344f-4476-ba4c-81ef272b6896")
 		)
 		(pin
 			"9"
-			(uuid "4cbfd9af-8c60-4ecc-bd54-ec381abebccd")
+			(uuid "5f470207-6717-4177-ae36-ec1e70ef0a4a")
 		)
 		(pin
 			"10"
-			(uuid "4c366b94-76bb-4658-9d1e-cd431ee423b7")
+			(uuid "e8977891-2098-4395-869a-9604f274ffdb")
 		)
 		(pin
 			"11"
-			(uuid "9236ec29-814b-4fcd-aacf-81f8c90c3060")
+			(uuid "9b6ae758-78f1-4527-9a96-e838c83603c9")
 		)
 		(pin
 			"12"
-			(uuid "6fa2bb8b-f118-4336-858e-89b9652cc446")
+			(uuid "f3a0a669-8e2e-4fe6-931e-0d7c6a54809a")
 		)
 		(pin
 			"13"
-			(uuid "84bd1d0e-8e8e-48e6-8580-5386cd0e616b")
+			(uuid "41a2a619-8e24-4373-86c0-bd3ba2bb88d9")
 		)
 		(pin
 			"14"
-			(uuid "f5cbb5a9-018e-4156-b4b0-79a647e51c60")
+			(uuid "689aedfd-d67c-416d-b567-50650bf2e890")
 		)
 		(pin
 			"15"
-			(uuid "9ac253aa-9d2d-4afc-bea3-c0dcdd64ec17")
+			(uuid "d822b6ff-fc6a-4500-bccc-1f8498e57978")
 		)
 		(pin
 			"16"
-			(uuid "a6d4a548-5071-4ef6-85be-e040cbe1555b")
+			(uuid "028b803d-1d30-4326-9ebf-fe9ba74ad260")
 		)
 		(pin
 			"17"
-			(uuid "a7476182-5a1c-4993-b4d0-f52a780b8cfe")
+			(uuid "341b1e9a-d738-4b36-9dca-eb2a97d232d3")
 		)
 		(pin
 			"18"
-			(uuid "26e2b861-b6bb-4076-ab3b-3ac3ae94f734")
+			(uuid "2987485b-99d6-40e6-ae0e-c866ac96dd4a")
 		)
 		(pin
 			"19"
-			(uuid "46ad039b-d5ed-44e4-a1e5-281d35d20fa1")
+			(uuid "7fd67c90-6471-4633-8b7d-8de899aeaa23")
 		)
 		(pin
 			"20"
-			(uuid "35e652a9-17a0-43a1-a712-447b01bc6653")
+			(uuid "fbc57b3c-02d7-4e3c-b429-2893391c9abf")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "J2")
 					(unit 1)
 				)
@@ -4037,17 +4061,17 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 59.69 170.18 0)
+		(at 59.69 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5b7fa71c-b984-498c-9bb1-02156d1ff5e1")
+		(uuid "39d4b585-e175-4925-8452-a58b11f31f80")
 		(property
 			"Reference"
 			"J3"
-			(at 59.69 167.64 0)
+			(at 59.69 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4058,7 +4082,7 @@
 		(property
 			"Value"
 			"GNSS"
-			(at 59.69 172.72 0)
+			(at 59.69 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4069,7 +4093,7 @@
 		(property
 			"Footprint"
 			"Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
-			(at 59.69 170.18 0)
+			(at 59.69 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4081,7 +4105,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 59.69 170.18 0)
+			(at 59.69 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4093,7 +4117,19 @@
 		(property
 			"Description"
 			"ATGM336H-5N 北斗/GPS 模块 1:VCC 2:GND 3:TX 4:RX"
-			(at 59.69 170.18 0)
+			(at 59.69 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2905415"
+			(at 59.69 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4104,25 +4140,25 @@
 		)
 		(pin
 			"1"
-			(uuid "4e2a93a8-78f0-4760-8831-b30f1e0dc13a")
+			(uuid "dbc87e2c-4d4f-4d4d-b462-5b46cb1c88fc")
 		)
 		(pin
 			"2"
-			(uuid "73b48b14-353b-414e-9ec4-f795a8da45be")
+			(uuid "221de137-9464-436a-9fe6-0656414b2c4a")
 		)
 		(pin
 			"3"
-			(uuid "6536e6b2-18f1-44ae-a12b-19f1815ea247")
+			(uuid "ff9aedef-816c-40ef-8f46-7708127a90f8")
 		)
 		(pin
 			"4"
-			(uuid "a39cc75e-3c0a-4f8f-9d5e-ee3dd94626e0")
+			(uuid "145c62b2-0ca8-4263-a154-756219e4656f")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "J3")
 					(unit 1)
 				)
@@ -4131,17 +4167,17 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x08")
-		(at 119.38 170.18 0)
+		(at 119.38 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5e7e23c3-5198-4ae8-9399-a0db16e6bfae")
+		(uuid "27c367f8-c999-4809-85f4-27cad17abce0")
 		(property
 			"Reference"
 			"J4"
-			(at 119.38 167.64 0)
+			(at 119.38 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4152,7 +4188,7 @@
 		(property
 			"Value"
 			"IMU"
-			(at 119.38 172.72 0)
+			(at 119.38 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4163,7 +4199,7 @@
 		(property
 			"Footprint"
 			"Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
-			(at 119.38 170.18 0)
+			(at 119.38 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4175,7 +4211,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 119.38 170.18 0)
+			(at 119.38 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4187,7 +4223,19 @@
 		(property
 			"Description"
 			"GY-521(MPU6050) 1:VCC 2:GND 3:SCL 4:SDA 5:XDA 6:XCL 7:AD0 8:INT"
-			(at 119.38 170.18 0)
+			(at 119.38 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2905417"
+			(at 119.38 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4198,41 +4246,41 @@
 		)
 		(pin
 			"1"
-			(uuid "81ce9ea4-d097-4bd4-b03f-00a3d902c7b2")
+			(uuid "9755e2ca-76c6-4eb7-b354-7013607c14b3")
 		)
 		(pin
 			"2"
-			(uuid "fad36178-b337-4d21-b698-8ca054192257")
+			(uuid "1eaba60e-a0a0-48fe-8ac1-497cf642429b")
 		)
 		(pin
 			"3"
-			(uuid "247ebf02-b175-4c16-8426-18fea1e503ce")
+			(uuid "cac268db-e572-4963-8940-298572ad5d0a")
 		)
 		(pin
 			"4"
-			(uuid "627ca363-a57c-4212-a614-86f81557387e")
+			(uuid "c1d00542-24ee-4644-9e03-e9a7f6c36e4c")
 		)
 		(pin
 			"5"
-			(uuid "cb5431fb-305d-4cc6-a59b-506a7369a857")
+			(uuid "a3e9a8a5-2795-437f-bbe1-fb253c59d33a")
 		)
 		(pin
 			"6"
-			(uuid "9a18831c-7a7f-4265-9e83-1e65da996581")
+			(uuid "7fa9be4c-d800-444a-bc3b-bd5bc1551815")
 		)
 		(pin
 			"7"
-			(uuid "1c2bb8e6-b90f-45c0-96a1-0d1746fa3c4d")
+			(uuid "116a0274-62aa-4680-9730-d61401f5e741")
 		)
 		(pin
 			"8"
-			(uuid "f107922f-bc93-418f-aa00-8ad5a2e0d2df")
+			(uuid "df7ea8d7-a7ad-405c-8207-f40742f6a970")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "J4")
 					(unit 1)
 				)
@@ -4241,17 +4289,17 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
-		(at 180.34 170.18 0)
+		(at 180.34 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2d2c7f44-306f-43a7-95f4-11ee066ce086")
+		(uuid "688657f8-196b-4187-96a6-cac2afbc3fe0")
 		(property
 			"Reference"
 			"J5"
-			(at 180.34 167.64 0)
+			(at 180.34 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4262,7 +4310,7 @@
 		(property
 			"Value"
 			"OLED"
-			(at 180.34 172.72 0)
+			(at 180.34 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4273,7 +4321,7 @@
 		(property
 			"Footprint"
 			"Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
-			(at 180.34 170.18 0)
+			(at 180.34 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4285,7 +4333,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 180.34 170.18 0)
+			(at 180.34 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4297,7 +4345,19 @@
 		(property
 			"Description"
 			"0.96 寸 SSD1306 OLED 1:GND 2:VCC 3:SCL 4:SDA"
-			(at 180.34 170.18 0)
+			(at 180.34 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2905415"
+			(at 180.34 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4308,25 +4368,25 @@
 		)
 		(pin
 			"1"
-			(uuid "a49e6d70-aef8-4b0d-9da4-c3260e9c4f6a")
+			(uuid "2bba4fb8-55aa-4329-bdaf-8de8510a62b5")
 		)
 		(pin
 			"2"
-			(uuid "87967a54-ae05-4bdf-8e48-da8e10bffb34")
+			(uuid "bb9278b3-ba15-49a0-8d5e-f5d13907fd82")
 		)
 		(pin
 			"3"
-			(uuid "171d229c-7db3-47a4-a4e6-49e5fbbd7ba3")
+			(uuid "d158df47-be5d-4fd6-9065-b6bd433e97fb")
 		)
 		(pin
 			"4"
-			(uuid "c57cbc1f-26f7-4ea6-a525-72116f60acc4")
+			(uuid "af66c480-1c88-404e-8d8d-43f9e79ce131")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "J5")
 					(unit 1)
 				)
@@ -4335,17 +4395,17 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 240.03 170.18 0)
+		(at 240.03 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "8ab9ca9c-b5a5-4d1b-b30b-0030440a6e4c")
+		(uuid "1ff26a0b-2c12-44c8-9ec8-03a638edd81f")
 		(property
 			"Reference"
 			"J6"
-			(at 240.03 167.64 0)
+			(at 240.03 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4356,7 +4416,7 @@
 		(property
 			"Value"
 			"DEBUG"
-			(at 240.03 172.72 0)
+			(at 240.03 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4367,7 +4427,7 @@
 		(property
 			"Footprint"
 			"Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
-			(at 240.03 170.18 0)
+			(at 240.03 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4379,7 +4439,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 240.03 170.18 0)
+			(at 240.03 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4391,7 +4451,19 @@
 		(property
 			"Description"
 			"调试串口（接 CH340）1:GND 2:TX 3:RX"
-			(at 240.03 170.18 0)
+			(at 240.03 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2932670"
+			(at 240.03 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4402,21 +4474,21 @@
 		)
 		(pin
 			"1"
-			(uuid "128a3e68-81a9-4b05-bb10-84c4890aa537")
+			(uuid "27dae3f2-825a-4135-8e2d-7025f311dfce")
 		)
 		(pin
 			"2"
-			(uuid "45f354a4-4c5f-44e1-903a-a0fac4687eb9")
+			(uuid "aefc31ec-59e3-4bdc-b01e-2970d776315c")
 		)
 		(pin
 			"3"
-			(uuid "40405e21-0298-4bd7-a054-1aa694df3681")
+			(uuid "260f53d4-4abd-4e21-a9d7-a788ebc422db")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "J6")
 					(unit 1)
 				)
@@ -4425,17 +4497,17 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
-		(at 299.72 170.18 0)
+		(at 299.72 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a92fc0b2-6994-47c4-9c37-fbfd3b3e4db4")
+		(uuid "804f2e8b-3303-4fd3-b58b-0b9c03131850")
 		(property
 			"Reference"
 			"J7"
-			(at 299.72 167.64 0)
+			(at 299.72 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4446,7 +4518,7 @@
 		(property
 			"Value"
 			"BUZZER"
-			(at 299.72 172.72 0)
+			(at 299.72 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4457,7 +4529,7 @@
 		(property
 			"Footprint"
 			"Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
-			(at 299.72 170.18 0)
+			(at 299.72 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4469,7 +4541,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 299.72 170.18 0)
+			(at 299.72 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4481,7 +4553,19 @@
 		(property
 			"Description"
 			"有源蜂鸣器模块 1:VCC 2:GND 3:SIG"
-			(at 299.72 170.18 0)
+			(at 299.72 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2932670"
+			(at 299.72 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4492,21 +4576,21 @@
 		)
 		(pin
 			"1"
-			(uuid "984f27c0-4d4f-4c78-adf5-1ff63b872966")
+			(uuid "fa19c93c-e20f-4c6c-bb0f-fe054fda2b8d")
 		)
 		(pin
 			"2"
-			(uuid "ddcca91d-ff9c-4f47-b3c1-5095f5a680e5")
+			(uuid "b1dd34a8-98b3-401c-b1c2-4a6a833d6d4b")
 		)
 		(pin
 			"3"
-			(uuid "e00e13e4-4399-40bb-88bd-f807c88f5683")
+			(uuid "901827ab-63c8-4647-9ded-060ed3526fb4")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "J7")
 					(unit 1)
 				)
@@ -4515,17 +4599,17 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 359.41 170.18 0)
+		(at 359.41 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "cc7600e6-70e2-40c9-8f41-d06277323b1f")
+		(uuid "937e7483-68a7-4204-8b71-72ede4726860")
 		(property
 			"Reference"
 			"J8"
-			(at 359.41 167.64 0)
+			(at 359.41 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4536,7 +4620,7 @@
 		(property
 			"Value"
 			"5V_IN"
-			(at 359.41 172.72 0)
+			(at 359.41 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4547,7 +4631,7 @@
 		(property
 			"Footprint"
 			"Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
-			(at 359.41 170.18 0)
+			(at 359.41 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4559,7 +4643,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 359.41 170.18 0)
+			(at 359.41 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4571,7 +4655,19 @@
 		(property
 			"Description"
 			"可选外部 5V 输入 1:5V 2:GND（不要与核心板 USB 同时供电）"
-			(at 359.41 170.18 0)
+			(at 359.41 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2905414"
+			(at 359.41 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4582,17 +4678,17 @@
 		)
 		(pin
 			"1"
-			(uuid "21f6caac-f419-4354-ad5d-f951caa51c75")
+			(uuid "6e9c35b4-fc94-48f5-9750-8db35e5a40bb")
 		)
 		(pin
 			"2"
-			(uuid "f482a71c-2d55-4872-8e1a-3c6bdc4eebed")
+			(uuid "44e0dc20-b2ea-49d2-b943-c77f80d2c976")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "J8")
 					(unit 1)
 				)
@@ -4601,17 +4697,17 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AMS1117-3.3")
-		(at 59.69 214.63 0)
+		(at 59.69 232.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "be3c04b2-6484-4a28-b6f5-fbf240d9d2f6")
+		(uuid "9d4fee3f-c67e-41b5-af1b-aaafa2b57a6d")
 		(property
 			"Reference"
 			"U1"
-			(at 59.69 212.09 0)
+			(at 59.69 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4622,7 +4718,7 @@
 		(property
 			"Value"
 			"AMS1117-3.3"
-			(at 59.69 217.17 0)
+			(at 59.69 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4633,7 +4729,7 @@
 		(property
 			"Footprint"
 			"Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 59.69 214.63 0)
+			(at 59.69 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4645,7 +4741,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 59.69 214.63 0)
+			(at 59.69 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4657,7 +4753,19 @@
 		(property
 			"Description"
 			"5V→3.3V 稳压，给 GNSS/IMU/OLED/蜂鸣器模块供电"
-			(at 59.69 214.63 0)
+			(at 59.69 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C6186"
+			(at 59.69 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4668,21 +4776,21 @@
 		)
 		(pin
 			"1"
-			(uuid "c0ca8519-33a8-435e-bdd9-7542ab13bb31")
+			(uuid "db04f4e0-e19d-4754-8048-0d4ec5c96885")
 		)
 		(pin
 			"2"
-			(uuid "131a2db9-aff6-4c28-9dc4-0046a94a6bf4")
+			(uuid "cdd7bf4c-148f-45c3-920f-09081b13e5e3")
 		)
 		(pin
 			"3"
-			(uuid "d6bf06e4-9f84-434b-9fd4-8cb70fa6450d")
+			(uuid "3952f0f1-17bc-4ae1-b4b8-f93bbe50b0b5")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "U1")
 					(unit 1)
 				)
@@ -4691,17 +4799,17 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 110.49 214.63 0)
+		(at 149.86 232.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "6706c493-4f1f-4ece-bccd-4e7835b5dc79")
+		(uuid "0501f874-ec92-4457-bf31-9331afbec81d")
 		(property
 			"Reference"
 			"C1"
-			(at 110.49 212.09 0)
+			(at 149.86 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4712,7 +4820,7 @@
 		(property
 			"Value"
 			"10uF"
-			(at 110.49 217.17 0)
+			(at 149.86 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4722,8 +4830,8 @@
 		)
 		(property
 			"Footprint"
-			"Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
-			(at 110.49 214.63 0)
+			"Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+			(at 149.86 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4735,7 +4843,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 110.49 214.63 0)
+			(at 149.86 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4747,7 +4855,19 @@
 		(property
 			"Description"
 			"稳压输入滤波"
-			(at 110.49 214.63 0)
+			(at 149.86 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C106654"
+			(at 149.86 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4758,17 +4878,17 @@
 		)
 		(pin
 			"1"
-			(uuid "78f050a1-6bf7-4b4f-b0ff-5bd36b99c336")
+			(uuid "c46863f9-bb20-48d8-98d3-c82bf58e2bde")
 		)
 		(pin
 			"2"
-			(uuid "2dbd630a-39f8-419e-8a1c-aafe2d02b2db")
+			(uuid "06078506-3a8d-4ea2-acc4-0869e85f012b")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "C1")
 					(unit 1)
 				)
@@ -4777,17 +4897,17 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 149.86 214.63 0)
+		(at 190.5 232.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "986cb47e-369d-4895-8af2-35a95d4894c3")
+		(uuid "00c8926d-1c79-4c89-857f-d0d4c8328792")
 		(property
 			"Reference"
 			"C2"
-			(at 149.86 212.09 0)
+			(at 190.5 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4798,7 +4918,7 @@
 		(property
 			"Value"
 			"10uF"
-			(at 149.86 217.17 0)
+			(at 190.5 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4808,8 +4928,8 @@
 		)
 		(property
 			"Footprint"
-			"Capacitor_THT:CP_Radial_D5.0mm_P2.50mm"
-			(at 149.86 214.63 0)
+			"Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+			(at 190.5 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4821,7 +4941,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 149.86 214.63 0)
+			(at 190.5 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4833,7 +4953,19 @@
 		(property
 			"Description"
 			"稳压输出滤波"
-			(at 149.86 214.63 0)
+			(at 190.5 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C106654"
+			(at 190.5 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4844,17 +4976,17 @@
 		)
 		(pin
 			"1"
-			(uuid "10643821-67a6-41e4-8ec5-bb5d175b9d74")
+			(uuid "17779ad1-dd4d-4f83-86d8-da07a2aae404")
 		)
 		(pin
 			"2"
-			(uuid "c2ad19d3-0967-4082-b682-cb0ef38a9722")
+			(uuid "06962c75-ce6b-4a43-bf6a-1dddb71b23b6")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "C2")
 					(unit 1)
 				)
@@ -4863,17 +4995,17 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 190.5 214.63 0)
+		(at 229.87 232.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "629c9b0e-5154-4c08-b334-0ed39ea6a3e6")
+		(uuid "052c7cb5-a8a4-45b9-80ff-5d3ddc8383d2")
 		(property
 			"Reference"
 			"C3"
-			(at 190.5 212.09 0)
+			(at 229.87 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4884,7 +5016,7 @@
 		(property
 			"Value"
 			"100nF"
-			(at 190.5 217.17 0)
+			(at 229.87 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4895,7 +5027,7 @@
 		(property
 			"Footprint"
 			"Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
-			(at 190.5 214.63 0)
+			(at 229.87 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4907,7 +5039,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 190.5 214.63 0)
+			(at 229.87 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4918,8 +5050,20 @@
 		)
 		(property
 			"Description"
-			"3V3 高频去耦"
-			(at 190.5 214.63 0)
+			"AMS1117 输出高频退耦（紧贴散热焊盘）"
+			(at 229.87 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C527620"
+			(at 229.87 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4930,17 +5074,17 @@
 		)
 		(pin
 			"1"
-			(uuid "f2b35389-6f13-4aa3-bdb3-b2dcd1f97571")
+			(uuid "ff6b1747-dd2f-46c2-bbe2-9aec1c0a62fe")
 		)
 		(pin
 			"2"
-			(uuid "5fc4adac-d186-43a2-92d4-ac696fa0255b")
+			(uuid "0ee86fe5-a4c6-47c4-8639-4a9069670029")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "C3")
 					(unit 1)
 				)
@@ -4948,18 +5092,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 229.87 214.63 0)
+		(lib_id "Device:C")
+		(at 59.69 195.58 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7493cabc-4462-44c1-91ce-d8d4754e261d")
+		(uuid "9aa1d5c0-6fe0-4eda-ac22-485d7a7ee9a9")
 		(property
 			"Reference"
-			"R1"
-			(at 229.87 212.09 0)
+			"C4"
+			(at 59.69 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4969,8 +5113,8 @@
 		)
 		(property
 			"Value"
-			"1k"
-			(at 229.87 217.17 0)
+			"100nF"
+			(at 59.69 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4980,8 +5124,8 @@
 		)
 		(property
 			"Footprint"
-			"Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 229.87 214.63 0)
+			"Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+			(at 59.69 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4993,7 +5137,497 @@
 		(property
 			"Datasheet"
 			""
-			(at 229.87 214.63 0)
+			(at 59.69 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"GNSS 模块 VCC 退耦"
+			(at 59.69 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C527620"
+			(at 59.69 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "0942860a-7a5b-4555-93ba-40ea75349006")
+		)
+		(pin
+			"2"
+			(uuid "3fa63499-147c-4afb-80a8-bba185d391ec")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 119.38 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b426b4f9-5de1-48b5-9b1f-ca4ea91c2f1f")
+		(property
+			"Reference"
+			"C5"
+			(at 119.38 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Value"
+			"100nF"
+			(at 119.38 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+			(at 119.38 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 119.38 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"IMU 模块 VCC 退耦"
+			(at 119.38 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C527620"
+			(at 119.38 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "b4bf7148-73e4-460c-a524-96d503b63772")
+		)
+		(pin
+			"2"
+			(uuid "269681eb-e67c-4f5e-9fa6-0121c09a9eb3")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 180.34 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "da56ad6d-a803-4670-af2b-3853ec430a5e")
+		(property
+			"Reference"
+			"C6"
+			(at 180.34 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Value"
+			"100nF"
+			(at 180.34 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+			(at 180.34 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 180.34 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"OLED 模块 VCC 退耦"
+			(at 180.34 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C527620"
+			(at 180.34 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "376f722a-b200-4081-8d3d-be7f67b1eb9e")
+		)
+		(pin
+			"2"
+			(uuid "a3378964-52d4-4386-b577-ace9c65a64fd")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 240.03 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4629015d-a89e-49db-9bf4-8d3add89d872")
+		(property
+			"Reference"
+			"C7"
+			(at 240.03 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Value"
+			"100nF"
+			(at 240.03 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+			(at 240.03 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 240.03 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"蜂鸣器模块 VCC 退耦"
+			(at 240.03 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C527620"
+			(at 240.03 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "059af8cf-423d-49cf-bb8a-537449a14c0e")
+		)
+		(pin
+			"2"
+			(uuid "933ab62d-8da2-4dbf-8de8-d2bd3f907b13")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 105.41 232.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7bab1045-da2a-4dda-a310-f1cd3b14ad73")
+		(property
+			"Reference"
+			"C9"
+			(at 105.41 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Value"
+			"100nF"
+			(at 105.41 234.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+			(at 105.41 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 105.41 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			"AMS1117 输入退耦"
+			(at 105.41 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C527620"
+			(at 105.41 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "27ae5dd6-0e35-446a-bfab-539797afb9b5")
+		)
+		(pin
+			"2"
+			(uuid "bb0f37d8-04a6-49b2-8ebc-405ae53768a6")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 270.51 232.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f67e43fb-7889-4070-8f05-cd197570d32f")
+		(property
+			"Reference"
+			"R1"
+			(at 270.51 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Value"
+			"1k"
+			(at 270.51 234.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			"Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 270.51 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 270.51 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5005,7 +5639,19 @@
 		(property
 			"Description"
 			"电源指示灯限流"
-			(at 229.87 214.63 0)
+			(at 270.51 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2903245"
+			(at 270.51 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5016,17 +5662,17 @@
 		)
 		(pin
 			"1"
-			(uuid "dfa7db88-c928-4155-9892-6705af06572c")
+			(uuid "bb0ce64b-4445-46e8-84d3-148200bf5de1")
 		)
 		(pin
 			"2"
-			(uuid "c4880067-216c-4264-9bd3-68cca3de21e0")
+			(uuid "6e480e28-df99-4cf1-8ecc-e5203893f945")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "R1")
 					(unit 1)
 				)
@@ -5035,17 +5681,17 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 320.04 214.63 0)
+		(at 350.52 232.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4762aeac-c072-48fc-924a-95ea5cd8412e")
+		(uuid "94cef8ce-62b3-44d9-b9c9-4021c28e7042")
 		(property
 			"Reference"
 			"R2"
-			(at 320.04 212.09 0)
+			(at 350.52 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5056,7 +5702,7 @@
 		(property
 			"Value"
 			"1k"
-			(at 320.04 217.17 0)
+			(at 350.52 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5067,7 +5713,7 @@
 		(property
 			"Footprint"
 			"Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 320.04 214.63 0)
+			(at 350.52 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5079,7 +5725,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 320.04 214.63 0)
+			(at 350.52 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5091,7 +5737,19 @@
 		(property
 			"Description"
 			"报警指示灯限流"
-			(at 320.04 214.63 0)
+			(at 350.52 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2903245"
+			(at 350.52 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5102,17 +5760,17 @@
 		)
 		(pin
 			"1"
-			(uuid "9a4b5244-fb21-48f9-b089-5c79da279949")
+			(uuid "fd5b0506-f952-49a9-a6e3-e4605c0cdf05")
 		)
 		(pin
 			"2"
-			(uuid "3ae0d3d5-51e4-4fe8-8aef-e6a748750ef8")
+			(uuid "5dfcf5be-5436-4e01-babf-32097ac78535")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "R2")
 					(unit 1)
 				)
@@ -5121,17 +5779,17 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 59.69 250.19 0)
+		(at 115.57 261.62 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "99a96e86-7411-46cd-9405-4638477b6551")
+		(uuid "9d80a70e-5f9b-4fad-9c27-d5088e1df031")
 		(property
 			"Reference"
 			"R3"
-			(at 59.69 247.65 0)
+			(at 115.57 259.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5142,7 +5800,7 @@
 		(property
 			"Value"
 			"4.7k"
-			(at 59.69 252.73 0)
+			(at 115.57 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5153,7 +5811,7 @@
 		(property
 			"Footprint"
 			"Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 59.69 250.19 0)
+			(at 115.57 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5165,7 +5823,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 59.69 250.19 0)
+			(at 115.57 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5177,7 +5835,19 @@
 		(property
 			"Description"
 			"I2C1 SCL 上拉"
-			(at 59.69 250.19 0)
+			(at 115.57 261.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C119339"
+			(at 115.57 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5188,17 +5858,17 @@
 		)
 		(pin
 			"1"
-			(uuid "2b69c863-bf54-4a98-bbb8-382ae0f3a6bc")
+			(uuid "0ba15613-9e88-4724-8778-5f6363cf0efb")
 		)
 		(pin
 			"2"
-			(uuid "19901596-1d93-4e87-a817-f81e46886d1d")
+			(uuid "db680aac-6f95-4d9f-b78c-3a1731c75f44")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "R3")
 					(unit 1)
 				)
@@ -5207,17 +5877,17 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 105.41 250.19 0)
+		(at 160.02 261.62 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "acf0d7d4-b08f-4093-88f4-2beb5cbeacd3")
+		(uuid "08870e6b-57b4-4309-8c0f-dcd2d4032337")
 		(property
 			"Reference"
 			"R4"
-			(at 105.41 247.65 0)
+			(at 160.02 259.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5228,7 +5898,7 @@
 		(property
 			"Value"
 			"4.7k"
-			(at 105.41 252.73 0)
+			(at 160.02 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5239,7 +5909,7 @@
 		(property
 			"Footprint"
 			"Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 105.41 250.19 0)
+			(at 160.02 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5251,7 +5921,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 105.41 250.19 0)
+			(at 160.02 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5263,7 +5933,19 @@
 		(property
 			"Description"
 			"I2C1 SDA 上拉"
-			(at 105.41 250.19 0)
+			(at 160.02 261.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C119339"
+			(at 160.02 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5274,17 +5956,17 @@
 		)
 		(pin
 			"1"
-			(uuid "164d3195-34ff-4bd6-9786-13a77bcea1ae")
+			(uuid "192a731e-09ac-4ac1-929b-229f46e61d99")
 		)
 		(pin
 			"2"
-			(uuid "03d7fb08-19e9-40f1-96ac-216bd1f4817f")
+			(uuid "bc0455df-aa57-4307-9ada-a6378b1996f7")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "R4")
 					(unit 1)
 				)
@@ -5293,17 +5975,17 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 149.86 250.19 0)
+		(at 204.47 261.62 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "06c01dfc-08ad-4788-9442-55b96cbb40b6")
+		(uuid "f0cac240-3308-4135-9117-5331d3dc11da")
 		(property
 			"Reference"
 			"R5"
-			(at 149.86 247.65 0)
+			(at 204.47 259.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5314,7 +5996,7 @@
 		(property
 			"Value"
 			"4.7k"
-			(at 149.86 252.73 0)
+			(at 204.47 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5325,7 +6007,7 @@
 		(property
 			"Footprint"
 			"Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 149.86 250.19 0)
+			(at 204.47 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5337,7 +6019,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 149.86 250.19 0)
+			(at 204.47 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5349,7 +6031,19 @@
 		(property
 			"Description"
 			"I2C2 SCL 上拉"
-			(at 149.86 250.19 0)
+			(at 204.47 261.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C119339"
+			(at 204.47 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5360,17 +6054,17 @@
 		)
 		(pin
 			"1"
-			(uuid "19bb40e3-9e31-49fc-ac7f-49b24365eca7")
+			(uuid "02aa35cc-6e79-4411-a380-687e2ec51cc9")
 		)
 		(pin
 			"2"
-			(uuid "78930018-2891-4383-b148-1a3b3093a4cc")
+			(uuid "e4ba198d-3a51-4072-a0f2-70d83ea0c060")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "R5")
 					(unit 1)
 				)
@@ -5379,17 +6073,17 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 195.58 250.19 0)
+		(at 250.19 261.62 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ad5929e7-3695-4e58-9eb7-65c2104ba303")
+		(uuid "62facb0f-9695-4e7f-b1d8-706e51b45f1c")
 		(property
 			"Reference"
 			"R6"
-			(at 195.58 247.65 0)
+			(at 250.19 259.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5400,7 +6094,7 @@
 		(property
 			"Value"
 			"4.7k"
-			(at 195.58 252.73 0)
+			(at 250.19 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5411,7 +6105,7 @@
 		(property
 			"Footprint"
 			"Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
-			(at 195.58 250.19 0)
+			(at 250.19 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5423,7 +6117,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 195.58 250.19 0)
+			(at 250.19 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5435,7 +6129,19 @@
 		(property
 			"Description"
 			"I2C2 SDA 上拉"
-			(at 195.58 250.19 0)
+			(at 250.19 261.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C119339"
+			(at 250.19 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5446,17 +6152,17 @@
 		)
 		(pin
 			"1"
-			(uuid "339620c7-2449-4ced-9eda-ddfa2f64d875")
+			(uuid "6a73760f-91a3-46f4-abd2-5f4632314c9d")
 		)
 		(pin
 			"2"
-			(uuid "bb067da1-7745-4dca-87ed-42a14385f7c8")
+			(uuid "1135986b-3f70-4802-ab2f-c451141c95ea")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "R6")
 					(unit 1)
 				)
@@ -5465,17 +6171,17 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 275.59 214.63 0)
+		(at 309.88 232.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c47c848f-ffab-444a-a12a-9890a91d3cdc")
+		(uuid "c8c852dc-1f15-4d46-832e-b2de819335ae")
 		(property
 			"Reference"
 			"LED1"
-			(at 275.59 212.09 0)
+			(at 309.88 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5486,7 +6192,7 @@
 		(property
 			"Value"
 			"PWR"
-			(at 275.59 217.17 0)
+			(at 309.88 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5497,7 +6203,7 @@
 		(property
 			"Footprint"
 			"LED_THT:LED_D5.0mm"
-			(at 275.59 214.63 0)
+			(at 309.88 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5509,7 +6215,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 275.59 214.63 0)
+			(at 309.88 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5521,7 +6227,19 @@
 		(property
 			"Description"
 			"3V3 电源指示"
-			(at 275.59 214.63 0)
+			(at 309.88 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C7117617"
+			(at 309.88 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5532,17 +6250,17 @@
 		)
 		(pin
 			"1"
-			(uuid "f8face26-b88c-4f1e-9c9a-aba0d0884a90")
+			(uuid "99b141fc-b0de-4567-b7a7-1c3bfc521dab")
 		)
 		(pin
 			"2"
-			(uuid "2b71a188-261a-4176-8df2-7dc103fa7a66")
+			(uuid "f19a10c6-70bf-415f-8cff-e5b65a79e6a2")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "LED1")
 					(unit 1)
 				)
@@ -5551,17 +6269,17 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 364.49 214.63 0)
+		(at 389.89 232.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e0fde8c7-51d0-4e7b-b612-5c595c3b64c0")
+		(uuid "a7d1990c-3fee-40f6-8f9e-82b65544b87d")
 		(property
 			"Reference"
 			"LED2"
-			(at 364.49 212.09 0)
+			(at 389.89 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5572,7 +6290,7 @@
 		(property
 			"Value"
 			"ALARM"
-			(at 364.49 217.17 0)
+			(at 389.89 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5583,7 +6301,7 @@
 		(property
 			"Footprint"
 			"LED_THT:LED_D5.0mm"
-			(at 364.49 214.63 0)
+			(at 389.89 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5595,7 +6313,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 364.49 214.63 0)
+			(at 389.89 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5607,7 +6325,19 @@
 		(property
 			"Description"
 			"报警指示（PB15）"
-			(at 364.49 214.63 0)
+			(at 389.89 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C6926004"
+			(at 389.89 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5618,17 +6348,17 @@
 		)
 		(pin
 			"1"
-			(uuid "7a894b53-851d-4bd3-aeef-9dfc3631d6c6")
+			(uuid "a2ac797d-9a27-4a9e-9aae-d6d2d558477c")
 		)
 		(pin
 			"2"
-			(uuid "d02b7011-24ae-43be-b64e-d44b68564305")
+			(uuid "79fd9689-65db-4603-97d2-c1511379f757")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "LED2")
 					(unit 1)
 				)
@@ -5637,17 +6367,17 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 245.11 250.19 0)
+		(at 289.56 195.58 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "07cbef0b-5d6f-47c8-ab98-ecfae0f077ea")
+		(uuid "26cba6e7-4c5d-4de3-9e61-9acb4229706a")
 		(property
 			"Reference"
 			"SW1"
-			(at 245.11 247.65 0)
+			(at 289.56 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5658,7 +6388,7 @@
 		(property
 			"Value"
 			"KEY1"
-			(at 245.11 252.73 0)
+			(at 289.56 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5669,7 +6399,7 @@
 		(property
 			"Footprint"
 			"Button_Switch_THT:SW_PUSH_6mm"
-			(at 245.11 250.19 0)
+			(at 289.56 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5681,7 +6411,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 245.11 250.19 0)
+			(at 289.56 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5693,7 +6423,19 @@
 		(property
 			"Description"
 			"布防/撤防键（PB12）"
-			(at 245.11 250.19 0)
+			(at 289.56 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2837515"
+			(at 289.56 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5704,17 +6446,17 @@
 		)
 		(pin
 			"1"
-			(uuid "076ea01d-003d-4915-9254-4c5a71f8ae11")
+			(uuid "6e7b5c34-d9bb-4b64-9dc3-f3de386379b1")
 		)
 		(pin
 			"2"
-			(uuid "b3038f26-e724-409c-8c27-658847b0ab60")
+			(uuid "3b140664-58c8-43bb-9e25-1830157c014c")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "SW1")
 					(unit 1)
 				)
@@ -5723,17 +6465,17 @@
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
-		(at 294.64 250.19 0)
+		(at 340.36 195.58 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "84cd0272-abae-4b01-bb72-4c8be8b5a234")
+		(uuid "6a468eb2-a561-481e-bfc3-f7fd322ee8cd")
 		(property
 			"Reference"
 			"SW2"
-			(at 294.64 247.65 0)
+			(at 340.36 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5744,7 +6486,7 @@
 		(property
 			"Value"
 			"KEY2"
-			(at 294.64 252.73 0)
+			(at 340.36 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5755,7 +6497,7 @@
 		(property
 			"Footprint"
 			"Button_Switch_THT:SW_PUSH_6mm"
-			(at 294.64 250.19 0)
+			(at 340.36 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5767,7 +6509,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 294.64 250.19 0)
+			(at 340.36 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5779,7 +6521,19 @@
 		(property
 			"Description"
 			"消音键（PB13）"
-			(at 294.64 250.19 0)
+			(at 340.36 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"LCSC"
+			"C2837515"
+			(at 340.36 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5790,17 +6544,17 @@
 		)
 		(pin
 			"1"
-			(uuid "8478cf39-7239-4a33-b7bd-9e3fc22001d6")
+			(uuid "898ca508-56c4-4c96-ae40-398db2c750e8")
 		)
 		(pin
 			"2"
-			(uuid "dd72042d-4d4d-400f-a0ed-42d62e79c891")
+			(uuid "6a9904d2-3ac5-49de-8e4d-6a2a120c5023")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "SW2")
 					(unit 1)
 				)
@@ -5809,17 +6563,17 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 335.28 250.19 0)
+		(at 15.24 261.62 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "8bc3fe0d-ea46-4ee1-bd4f-3bb2150e5116")
+		(uuid "7bb36bee-a077-4285-8a94-e778ac6cd252")
 		(property
 			"Reference"
 			"H1"
-			(at 335.28 247.65 0)
+			(at 15.24 259.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5830,7 +6584,7 @@
 		(property
 			"Value"
 			"M3"
-			(at 335.28 252.73 0)
+			(at 15.24 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5841,7 +6595,7 @@
 		(property
 			"Footprint"
 			"MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 335.28 250.19 0)
+			(at 15.24 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5853,7 +6607,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 335.28 250.19 0)
+			(at 15.24 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5865,7 +6619,7 @@
 		(property
 			"Description"
 			"M3 安装孔，焊盘接 GND"
-			(at 335.28 250.19 0)
+			(at 15.24 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5876,13 +6630,13 @@
 		)
 		(pin
 			"1"
-			(uuid "9678304e-3353-49d9-933c-6b9b4b857b32")
+			(uuid "b9223280-4667-4e58-82b2-2e22180526d3")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "H1")
 					(unit 1)
 				)
@@ -5891,17 +6645,17 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 355.6 250.19 0)
+		(at 35.56 261.62 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "5b4de69f-23d0-4853-927a-917f00602c6f")
+		(uuid "2d38f956-d1e5-4b57-b2ac-e7ddc1aed07f")
 		(property
 			"Reference"
 			"H2"
-			(at 355.6 247.65 0)
+			(at 35.56 259.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5912,7 +6666,7 @@
 		(property
 			"Value"
 			"M3"
-			(at 355.6 252.73 0)
+			(at 35.56 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5923,7 +6677,7 @@
 		(property
 			"Footprint"
 			"MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 355.6 250.19 0)
+			(at 35.56 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5935,7 +6689,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 355.6 250.19 0)
+			(at 35.56 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5947,7 +6701,7 @@
 		(property
 			"Description"
 			"M3 安装孔，焊盘接 GND"
-			(at 355.6 250.19 0)
+			(at 35.56 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5958,13 +6712,13 @@
 		)
 		(pin
 			"1"
-			(uuid "e27757ce-e2a2-4906-8834-d87a83bbd359")
+			(uuid "a2345576-5cd7-495c-8fb6-c3144bdc6a9a")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "H2")
 					(unit 1)
 				)
@@ -5973,17 +6727,17 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 374.65 250.19 0)
+		(at 54.61 261.62 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "27554df4-a718-4a45-b7da-790b4357ad91")
+		(uuid "854bf28b-8066-4dc8-a637-b23636a09bda")
 		(property
 			"Reference"
 			"H3"
-			(at 374.65 247.65 0)
+			(at 54.61 259.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5994,7 +6748,7 @@
 		(property
 			"Value"
 			"M3"
-			(at 374.65 252.73 0)
+			(at 54.61 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6005,7 +6759,7 @@
 		(property
 			"Footprint"
 			"MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 374.65 250.19 0)
+			(at 54.61 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6017,7 +6771,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 374.65 250.19 0)
+			(at 54.61 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6029,7 +6783,7 @@
 		(property
 			"Description"
 			"M3 安装孔，焊盘接 GND"
-			(at 374.65 250.19 0)
+			(at 54.61 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6040,13 +6794,13 @@
 		)
 		(pin
 			"1"
-			(uuid "88cc49e9-3198-45a0-8502-069db122c5c2")
+			(uuid "3b4c42d2-db67-44c9-9a4d-b3a419b2e6be")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "H3")
 					(unit 1)
 				)
@@ -6055,17 +6809,17 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 394.97 250.19 0)
+		(at 74.93 261.62 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
-		(uuid "d6ee7051-4c59-44f0-a8a0-304f1e185324")
+		(uuid "300596b2-19a0-426f-86b8-526ab9a5ed25")
 		(property
 			"Reference"
 			"H4"
-			(at 394.97 247.65 0)
+			(at 74.93 259.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6076,7 +6830,7 @@
 		(property
 			"Value"
 			"M3"
-			(at 394.97 252.73 0)
+			(at 74.93 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6087,7 +6841,7 @@
 		(property
 			"Footprint"
 			"MountingHole:MountingHole_3.2mm_M3_Pad"
-			(at 394.97 250.19 0)
+			(at 74.93 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6099,7 +6853,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 394.97 250.19 0)
+			(at 74.93 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6111,7 +6865,7 @@
 		(property
 			"Description"
 			"M3 安装孔，焊盘接 GND"
-			(at 394.97 250.19 0)
+			(at 74.93 261.62 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6122,13 +6876,13 @@
 		)
 		(pin
 			"1"
-			(uuid "5518926b-d72c-4dd4-96e7-e8832ecb267b")
+			(uuid "bdd057b9-0701-42c6-aad1-4f03f642429b")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "H4")
 					(unit 1)
 				)
@@ -6137,135 +6891,146 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 97.79)
-			(xy 72.39 97.79)
+			(xy 74.93 92.71)
+			(xy 72.39 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fb56496e-9156-4fc5-a41a-038b22240456")
+		(uuid "281d4971-88bd-4eb7-a08c-8e4fa867981d")
 	)
 	(wire
 		(pts
-			(xy 74.93 100.33)
-			(xy 72.39 100.33)
+			(xy 74.93 95.25)
+			(xy 72.39 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "09e82eeb-8353-4c6a-8a34-3be1e04d06b2")
+		(uuid "585cde41-9355-49b6-85a8-767b23c57951")
 	)
 	(wire
 		(pts
-			(xy 74.93 118.11)
-			(xy 72.39 118.11)
+			(xy 74.93 113.03)
+			(xy 72.39 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00ffe165-d19a-43da-94ee-5dbc382407d1")
+		(uuid "64b622fe-bbbf-4d91-adcc-6abda59ccc33")
 	)
 	(wire
 		(pts
-			(xy 74.93 120.65)
-			(xy 72.39 120.65)
+			(xy 74.93 115.57)
+			(xy 72.39 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "825b3cac-f84d-4c29-86be-c1927c6ab681")
+		(uuid "aea718cd-f70d-4c37-9406-8e0fa898d048")
 	)
 	(wire
 		(pts
-			(xy 74.93 128.27)
-			(xy 72.39 128.27)
+			(xy 74.93 123.19)
+			(xy 72.39 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "863cb707-1737-4efe-81e0-91fd78d286d1")
+		(uuid "cfb8cc43-c8fb-497b-8cc5-5fc02adf1964")
 	)
 	(wire
 		(pts
-			(xy 72.39 128.27)
-			(xy 69.85 128.27)
+			(xy 72.39 123.19)
+			(xy 69.85 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a9bea8eb-0d22-4295-bdf7-a71bcc06e4ce")
+		(uuid "7e82f7c4-2592-4352-a735-52edf61e3438")
 	)
 	(wire
 		(pts
-			(xy 74.93 130.81)
-			(xy 72.39 130.81)
+			(xy 74.93 125.73)
+			(xy 72.39 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6c99f724-8b3a-4d5f-a294-66f6c73fe343")
+		(uuid "42b509f1-aa85-4bdd-a6b0-70185f36f1f7")
 	)
 	(wire
 		(pts
-			(xy 194.31 85.09)
-			(xy 191.77 85.09)
+			(xy 194.31 80.01)
+			(xy 191.77 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2ac1c819-47c8-401d-a10b-acd885745156")
+		(uuid "0033aeab-66ca-4047-8a4a-00f0a898db39")
 	)
 	(wire
 		(pts
-			(xy 194.31 87.63)
-			(xy 191.77 87.63)
+			(xy 194.31 82.55)
+			(xy 191.77 82.55)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dd98cf04-70c0-48f1-b35a-12862e3a6385")
+		(uuid "f9561d8e-6f8f-49a8-b51f-5e496bb6b983")
 	)
 	(wire
 		(pts
-			(xy 194.31 95.25)
-			(xy 191.77 95.25)
+			(xy 194.31 90.17)
+			(xy 191.77 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "619bd905-275c-4581-a28d-b152f740303e")
+		(uuid "5cfacde2-c1ab-41af-bb66-5414d5561611")
 	)
 	(wire
 		(pts
-			(xy 194.31 97.79)
-			(xy 191.77 97.79)
+			(xy 194.31 92.71)
+			(xy 191.77 92.71)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "65670145-bd2b-4939-aba1-71c93adbd2a6")
+		(uuid "bebc3cd6-c953-4052-b977-8322a4642bc4")
 	)
 	(wire
 		(pts
-			(xy 194.31 115.57)
-			(xy 191.77 115.57)
+			(xy 194.31 110.49)
+			(xy 191.77 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3fa5e045-efe9-4a1e-b562-d84b3eff2f88")
+		(uuid "e7189745-cb4b-465e-b9a0-cffc0413fdfb")
+	)
+	(wire
+		(pts
+			(xy 194.31 113.03)
+			(xy 191.77 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e2a82a2-78aa-447c-ab49-eece9c23fe3d")
 	)
 	(wire
 		(pts
@@ -6276,7 +7041,18 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c0e646e6-ff37-4758-b258-2d4fe4e787a1")
+		(uuid "1fa58102-e6b3-4bab-a7c7-a637fb8221ec")
+	)
+	(wire
+		(pts
+			(xy 194.31 120.65)
+			(xy 191.77 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93c7aad9-3230-4eb3-9c2e-31c57c71eccf")
 	)
 	(wire
 		(pts
@@ -6287,7 +7063,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f3f64e49-62b5-490b-81c6-e789f043f56a")
+		(uuid "808ad31a-6214-47a9-a3ef-2ff58df2eb9d")
 	)
 	(wire
 		(pts
@@ -6298,73 +7074,95 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9b5383ec-f349-47a2-8d88-e39e46ca9bc5")
+		(uuid "ac057b24-b6fe-4a77-9e41-441b14ad3cb5")
 	)
 	(wire
 		(pts
-			(xy 194.31 128.27)
-			(xy 191.77 128.27)
+			(xy 54.61 152.4)
+			(xy 52.07 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "961e487f-f752-42f8-939d-e148f4c0f85a")
+		(uuid "a5eca3b5-f3f8-444c-806b-101af7b29e9f")
 	)
 	(wire
 		(pts
-			(xy 194.31 130.81)
-			(xy 191.77 130.81)
+			(xy 54.61 154.94)
+			(xy 52.07 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6ea7c693-ab41-4ccd-ae81-bf4aee4e271b")
+		(uuid "c5cbbe1d-5182-4d4f-8d84-5a987c087c6c")
 	)
 	(wire
 		(pts
-			(xy 54.61 167.64)
-			(xy 52.07 167.64)
+			(xy 54.61 157.48)
+			(xy 52.07 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "12ba1710-9260-4dfd-bbe1-dbfa89affdab")
+		(uuid "184f0864-47b1-437f-902d-2a117f413b07")
 	)
 	(wire
 		(pts
-			(xy 54.61 170.18)
-			(xy 52.07 170.18)
+			(xy 54.61 160.02)
+			(xy 52.07 160.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c4ec7f66-cee8-4475-843f-c00c95e883a2")
+		(uuid "02fdf626-cff9-4d5f-b276-8eaf1785f326")
 	)
 	(wire
 		(pts
-			(xy 54.61 172.72)
-			(xy 52.07 172.72)
+			(xy 114.3 147.32)
+			(xy 111.76 147.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c21bfa79-2887-4faa-99c6-d7bb40da1817")
+		(uuid "b9f4cb31-6401-4a14-af49-6055295b8389")
 	)
 	(wire
 		(pts
-			(xy 54.61 175.26)
-			(xy 52.07 175.26)
+			(xy 114.3 149.86)
+			(xy 111.76 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "83a11ea2-dbbd-4b5d-bde6-87f9ec56c001")
+		(uuid "96f382ba-073d-4715-8516-35a22d2108cb")
+	)
+	(wire
+		(pts
+			(xy 114.3 152.4)
+			(xy 111.76 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19369286-de88-4dff-b50b-ff5377215c22")
+	)
+	(wire
+		(pts
+			(xy 114.3 154.94)
+			(xy 111.76 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8af9b42-31d3-4c06-9566-25b9ecbc988d")
 	)
 	(wire
 		(pts
@@ -6375,562 +7173,628 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b1b37400-3dcc-4f1f-8006-30e44ea7ef82")
+		(uuid "a107f39d-2553-43d2-8a20-460f927e70c3")
 	)
 	(wire
 		(pts
-			(xy 114.3 165.1)
-			(xy 111.76 165.1)
+			(xy 175.26 152.4)
+			(xy 172.72 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e806f2f3-e39b-44bb-b6e0-77f782044506")
+		(uuid "3a2792bb-e187-471d-8271-9ef49c8c2a0d")
 	)
 	(wire
 		(pts
-			(xy 114.3 167.64)
-			(xy 111.76 167.64)
+			(xy 175.26 154.94)
+			(xy 172.72 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3c72a2ed-a4fa-4b46-b47f-c59382573355")
+		(uuid "04eced78-f58b-49fa-9174-a09ea3aba228")
 	)
 	(wire
 		(pts
-			(xy 114.3 170.18)
-			(xy 111.76 170.18)
+			(xy 175.26 157.48)
+			(xy 172.72 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2eeae8c8-4896-40d5-80d2-c881cd6ad503")
+		(uuid "0c120032-a4a7-4744-a045-756fd2e5bb2c")
 	)
 	(wire
 		(pts
-			(xy 114.3 177.8)
-			(xy 111.76 177.8)
+			(xy 175.26 160.02)
+			(xy 172.72 160.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "085e89b8-4f18-4689-81ba-c189c62f942e")
+		(uuid "b83fe81e-ef33-451d-8ff3-11dd4f4e2485")
 	)
 	(wire
 		(pts
-			(xy 175.26 167.64)
-			(xy 172.72 167.64)
+			(xy 234.95 152.4)
+			(xy 232.41 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0ec3ac6c-d53f-4773-9eb8-2bfb6c28f72b")
+		(uuid "f35b8259-54aa-4a94-8ddc-c91b214a5299")
 	)
 	(wire
 		(pts
-			(xy 175.26 170.18)
-			(xy 172.72 170.18)
+			(xy 234.95 154.94)
+			(xy 232.41 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "43378225-019a-46be-904d-994119260ab0")
+		(uuid "e05741cb-1be8-4ce5-9ec7-2b3781e9ebcf")
 	)
 	(wire
 		(pts
-			(xy 175.26 172.72)
-			(xy 172.72 172.72)
+			(xy 234.95 157.48)
+			(xy 232.41 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "70054ff6-7dfa-43ba-b868-9cb63b6f56c4")
+		(uuid "92e7b2a1-de63-4ec3-9e29-a60fbc009e44")
 	)
 	(wire
 		(pts
-			(xy 175.26 175.26)
-			(xy 172.72 175.26)
+			(xy 294.64 152.4)
+			(xy 292.1 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a93de5d5-3e6d-44dc-b04e-e0e44935ce2c")
+		(uuid "c6bc32f7-4321-4946-a553-b9e81750c8ad")
 	)
 	(wire
 		(pts
-			(xy 234.95 167.64)
-			(xy 232.41 167.64)
+			(xy 294.64 154.94)
+			(xy 292.1 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3a111b54-d8b8-41c7-898a-39b51e400073")
+		(uuid "0ca90551-f5d2-4da9-bc98-64cbd4d8dc25")
 	)
 	(wire
 		(pts
-			(xy 234.95 170.18)
-			(xy 232.41 170.18)
+			(xy 294.64 157.48)
+			(xy 292.1 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0a26a499-e21e-40ff-bc0e-d8105641c9f1")
+		(uuid "8fa221b6-7fe1-4825-b5d9-5824411cc8f0")
 	)
 	(wire
 		(pts
-			(xy 234.95 172.72)
-			(xy 232.41 172.72)
+			(xy 354.33 154.94)
+			(xy 351.79 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "576af263-16e1-44d0-8370-4428f8dce18f")
+		(uuid "d9315035-5afb-4c91-b466-2e9adcbb6c36")
 	)
 	(wire
 		(pts
-			(xy 294.64 167.64)
-			(xy 292.1 167.64)
+			(xy 351.79 154.94)
+			(xy 349.25 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "114db20a-461d-4f11-aa33-91201d31f720")
+		(uuid "9dcb3ef3-8cf5-495d-83e1-bebf64857106")
 	)
 	(wire
 		(pts
-			(xy 294.64 170.18)
-			(xy 292.1 170.18)
+			(xy 354.33 157.48)
+			(xy 351.79 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "86b83a78-2832-4182-9ff9-37bec43755f3")
+		(uuid "ce371304-aebf-43cb-a0df-65a43180b01e")
 	)
 	(wire
 		(pts
-			(xy 294.64 172.72)
-			(xy 292.1 172.72)
+			(xy 59.69 240.03)
+			(xy 59.69 242.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e24899c8-04a3-4d79-b6de-ccc5c97f6b67")
+		(uuid "d0b01a49-e6d8-43ed-a6d2-bddf15cf0e3b")
 	)
 	(wire
 		(pts
-			(xy 354.33 170.18)
-			(xy 351.79 170.18)
+			(xy 67.31 232.41)
+			(xy 69.85 232.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6ad85ffc-1796-4bb6-91d2-245612c3f634")
+		(uuid "2c3f5bfb-3929-452c-9d3a-49bad7f55e51")
 	)
 	(wire
 		(pts
-			(xy 351.79 170.18)
-			(xy 349.25 170.18)
+			(xy 52.07 232.41)
+			(xy 49.53 232.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8da60a3d-5c6e-48a8-b474-2cb11c36a038")
+		(uuid "5a84dd35-de14-4669-9364-dded447fec51")
 	)
 	(wire
 		(pts
-			(xy 354.33 172.72)
-			(xy 351.79 172.72)
+			(xy 149.86 228.6)
+			(xy 149.86 226.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "41531f5f-119a-4721-8bb8-1a443609dfb3")
+		(uuid "a767bc04-a842-4829-8ba1-f0812594199c")
 	)
 	(wire
 		(pts
-			(xy 59.69 222.25)
-			(xy 59.69 224.79)
+			(xy 149.86 236.22)
+			(xy 149.86 238.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5eca5277-11da-4d0a-a012-1fcde154783d")
+		(uuid "9851f880-0333-4919-9a21-090474e7cc67")
 	)
 	(wire
 		(pts
-			(xy 67.31 214.63)
-			(xy 69.85 214.63)
+			(xy 190.5 228.6)
+			(xy 190.5 226.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ca8a8a3f-a0ad-4b9d-af3d-5ca95e230698")
+		(uuid "6f293b2b-b69d-4485-a3ee-56008794470f")
 	)
 	(wire
 		(pts
-			(xy 52.07 214.63)
-			(xy 49.53 214.63)
+			(xy 190.5 236.22)
+			(xy 190.5 238.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "48530e11-59d1-479f-a0e0-33f2be23f4bd")
+		(uuid "9e50ce6e-04c9-4b0a-bd8d-2cc62292997f")
 	)
 	(wire
 		(pts
-			(xy 110.49 210.82)
-			(xy 110.49 208.28)
+			(xy 229.87 228.6)
+			(xy 229.87 226.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0c6676c1-c589-4313-ad5b-26b35b862e77")
+		(uuid "f18dab50-6d88-48ea-8ef5-efb4fded2a00")
 	)
 	(wire
 		(pts
-			(xy 110.49 218.44)
-			(xy 110.49 220.98)
+			(xy 229.87 236.22)
+			(xy 229.87 238.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "85a16a64-61d6-47f0-a4aa-0f765863154d")
+		(uuid "c356ef05-c954-4978-8389-a034e5bfb34a")
 	)
 	(wire
 		(pts
-			(xy 149.86 210.82)
-			(xy 149.86 208.28)
+			(xy 59.69 191.77)
+			(xy 59.69 189.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1de4e460-d208-4ae1-a7ff-71211a1d9826")
+		(uuid "912029ea-59f3-407f-80cf-0f8dfd908405")
 	)
 	(wire
 		(pts
-			(xy 149.86 218.44)
-			(xy 149.86 220.98)
+			(xy 59.69 199.39)
+			(xy 59.69 201.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "35e3d8c8-5bb7-4b29-8fd5-1e00f9d091b3")
+		(uuid "5df463a2-64c7-49a3-a6cb-993255f85aca")
 	)
 	(wire
 		(pts
-			(xy 190.5 210.82)
-			(xy 190.5 208.28)
+			(xy 119.38 191.77)
+			(xy 119.38 189.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7b5e3dc5-6642-4741-9f09-6dc92e0efdc8")
+		(uuid "f7b09c73-56f5-4715-9656-875adac96e7b")
 	)
 	(wire
 		(pts
-			(xy 190.5 218.44)
-			(xy 190.5 220.98)
+			(xy 119.38 199.39)
+			(xy 119.38 201.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1ad4e31f-67c3-4713-bcfc-6f330032c47f")
+		(uuid "65e7cc12-6d63-44ed-8cd4-06a4ae516370")
 	)
 	(wire
 		(pts
-			(xy 229.87 210.82)
-			(xy 229.87 208.28)
+			(xy 180.34 191.77)
+			(xy 180.34 189.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a8526c28-d344-463e-b8b3-062cb35ab4e6")
+		(uuid "f2f877c7-6133-48e1-9417-387b5f689476")
 	)
 	(wire
 		(pts
-			(xy 229.87 218.44)
-			(xy 229.87 220.98)
+			(xy 180.34 199.39)
+			(xy 180.34 201.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1a38e05a-a249-46c8-bfed-d8f6488302af")
+		(uuid "d559100a-565c-4a6f-8db5-08f3d90b181d")
 	)
 	(wire
 		(pts
-			(xy 320.04 210.82)
-			(xy 320.04 208.28)
+			(xy 240.03 191.77)
+			(xy 240.03 189.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1e542125-2023-4ed9-a409-7a6c83659ea4")
+		(uuid "1da6cc7a-4caa-448a-93e8-225cf7b96a32")
 	)
 	(wire
 		(pts
-			(xy 320.04 218.44)
-			(xy 320.04 220.98)
+			(xy 240.03 199.39)
+			(xy 240.03 201.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ec936dac-4ff0-4c52-8145-59b02bcf562a")
+		(uuid "d2df8c6b-f59c-4161-a13d-77736ce3e00a")
 	)
 	(wire
 		(pts
-			(xy 59.69 246.38)
-			(xy 59.69 243.84)
+			(xy 105.41 228.6)
+			(xy 105.41 226.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9df53b94-0fd5-47d0-a0d3-4736380b813c")
+		(uuid "7f00e921-4b49-4fa7-ba4a-9d2ebc041e8a")
 	)
 	(wire
 		(pts
-			(xy 59.69 254)
-			(xy 59.69 256.54)
+			(xy 105.41 236.22)
+			(xy 105.41 238.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d4152ffd-fe7c-4190-a389-fd55086eba00")
+		(uuid "e8b72789-693d-47b9-8ac3-38d84fa7023b")
 	)
 	(wire
 		(pts
-			(xy 105.41 246.38)
-			(xy 105.41 243.84)
+			(xy 270.51 228.6)
+			(xy 270.51 226.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "98b62114-7f2a-4d26-b0ad-bcc4a4503c0a")
+		(uuid "d437d7fd-6d0c-4c13-a684-2ba2f871a84d")
 	)
 	(wire
 		(pts
-			(xy 105.41 254)
-			(xy 105.41 256.54)
+			(xy 270.51 236.22)
+			(xy 270.51 238.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bbf769ff-3e5f-488b-a229-284b7499db32")
+		(uuid "7a074bfc-ab70-40a8-824d-f17f4d92c460")
 	)
 	(wire
 		(pts
-			(xy 149.86 246.38)
-			(xy 149.86 243.84)
+			(xy 350.52 228.6)
+			(xy 350.52 226.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5274d11e-40fb-484e-bdcf-7db86c8e3e5b")
+		(uuid "7180cc2a-f11c-4f79-bb0e-99641006f8fc")
 	)
 	(wire
 		(pts
-			(xy 149.86 254)
-			(xy 149.86 256.54)
+			(xy 350.52 236.22)
+			(xy 350.52 238.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a3b29601-1473-4d4f-9e3e-1ead6b0706fe")
+		(uuid "e77b3ff3-5f42-4555-a210-f7e513571942")
 	)
 	(wire
 		(pts
-			(xy 195.58 246.38)
-			(xy 195.58 243.84)
+			(xy 115.57 257.81)
+			(xy 115.57 255.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5af337d6-43c2-40d0-9c9b-a4d3d8893447")
+		(uuid "a2eb1fa2-fd2d-4bbb-bbd1-920d8728d51d")
 	)
 	(wire
 		(pts
-			(xy 195.58 254)
-			(xy 195.58 256.54)
+			(xy 115.57 265.43)
+			(xy 115.57 267.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9623d67e-c997-41b0-8b85-1023062b44d4")
+		(uuid "95074b5a-a17f-4777-b55a-39181ff3204f")
 	)
 	(wire
 		(pts
-			(xy 271.78 214.63)
-			(xy 269.24 214.63)
+			(xy 160.02 257.81)
+			(xy 160.02 255.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d60277a7-3abb-437c-b5e8-eb8212d5706c")
+		(uuid "84262268-7c05-49bb-a6ce-fa87a57746cf")
 	)
 	(wire
 		(pts
-			(xy 279.4 214.63)
-			(xy 281.94 214.63)
+			(xy 160.02 265.43)
+			(xy 160.02 267.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "32e2b4f9-5922-4416-af51-eccd192fae5d")
+		(uuid "21693eaf-0740-4299-a410-87bdbbbe3552")
 	)
 	(wire
 		(pts
-			(xy 360.68 214.63)
-			(xy 358.14 214.63)
+			(xy 204.47 257.81)
+			(xy 204.47 255.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "808b03d7-0bd9-48ba-9cf4-d9a6775aa0ef")
+		(uuid "e05c6636-be72-4929-a0e5-e575bca7d01d")
 	)
 	(wire
 		(pts
-			(xy 368.3 214.63)
-			(xy 370.84 214.63)
+			(xy 204.47 265.43)
+			(xy 204.47 267.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "50a968ab-f70e-44e4-87bf-1f1b9e82054e")
+		(uuid "8b34633e-98ac-41f7-a1bd-ba5a8851d844")
 	)
 	(wire
 		(pts
-			(xy 240.03 250.19)
-			(xy 237.49 250.19)
+			(xy 250.19 257.81)
+			(xy 250.19 255.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "77672e7e-69a2-4a1b-b1c7-65e8a0b1302e")
+		(uuid "be4ee127-1285-4aaa-98f1-a50e6c42e5cc")
 	)
 	(wire
 		(pts
-			(xy 250.19 250.19)
-			(xy 252.73 250.19)
+			(xy 250.19 265.43)
+			(xy 250.19 267.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "30b121ad-3860-4976-ac42-7e7e14c271c9")
+		(uuid "a6e744cb-e359-4b03-833d-e5422c08670f")
 	)
 	(wire
 		(pts
-			(xy 289.56 250.19)
-			(xy 287.02 250.19)
+			(xy 306.07 232.41)
+			(xy 303.53 232.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "011e1060-1e4e-4f68-95b5-23272eff0948")
+		(uuid "a64f1590-8347-427b-b3fe-0cd6b2a78efb")
 	)
 	(wire
 		(pts
-			(xy 299.72 250.19)
-			(xy 302.26 250.19)
+			(xy 313.69 232.41)
+			(xy 316.23 232.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a63b601f-e176-44f3-bd08-a3f6c77bd23c")
+		(uuid "65373312-5c45-4f6a-840c-0b0eb27e9eda")
 	)
 	(wire
 		(pts
-			(xy 335.28 252.73)
-			(xy 335.28 255.27)
+			(xy 386.08 232.41)
+			(xy 383.54 232.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ca50fc16-c780-4427-a007-474b443718b8")
+		(uuid "2e68501f-4017-40a9-bfb6-74ae7053db87")
 	)
 	(wire
 		(pts
-			(xy 355.6 252.73)
-			(xy 355.6 255.27)
+			(xy 393.7 232.41)
+			(xy 396.24 232.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6c225a89-e9a0-490b-9e53-54874045fb3a")
+		(uuid "ce73ea0b-c777-4f2e-b1c8-c12e122866a4")
 	)
 	(wire
 		(pts
-			(xy 374.65 252.73)
-			(xy 374.65 255.27)
+			(xy 284.48 195.58)
+			(xy 281.94 195.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dfad4b75-9ffd-4c59-8931-bf9c7ceb3383")
+		(uuid "269e1609-f514-4659-bdfc-16ea23351291")
 	)
 	(wire
 		(pts
-			(xy 394.97 252.73)
-			(xy 394.97 255.27)
+			(xy 294.64 195.58)
+			(xy 297.18 195.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3ea0ae62-35dc-42af-a111-587e16a3e757")
+		(uuid "8916a2a1-564e-48d4-82df-1891eb9f288a")
+	)
+	(wire
+		(pts
+			(xy 335.28 195.58)
+			(xy 332.74 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c52c6c61-92ee-4d4f-b899-44aa97fb2fc1")
+	)
+	(wire
+		(pts
+			(xy 345.44 195.58)
+			(xy 347.98 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e517503-88ba-4cc8-ba22-fa3ce88d1504")
+	)
+	(wire
+		(pts
+			(xy 15.24 264.16)
+			(xy 15.24 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7af66ac-7815-428f-aee1-5642c84ffaa4")
+	)
+	(wire
+		(pts
+			(xy 35.56 264.16)
+			(xy 35.56 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b5d02d2-369e-473d-8bbd-8bb7c7ddf54f")
+	)
+	(wire
+		(pts
+			(xy 54.61 264.16)
+			(xy 54.61 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e0bb179-ce33-4eec-81b2-105db35243ae")
+	)
+	(wire
+		(pts
+			(xy 74.93 264.16)
+			(xy 74.93 266.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b164b93e-1765-455a-ab7c-0746220e88d9")
 	)
 	(global_label
 		"DBG_TX"
 		(shape passive)
-		(at 72.39 97.79 0)
+		(at 72.39 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6938,12 +7802,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "0e28ff0e-bcef-4d9a-ab80-91fec5fb67c9")
+		(uuid "bb3b273f-a7d3-4f04-b598-ab8df3b9a9fe")
 	)
 	(global_label
 		"DBG_RX"
 		(shape passive)
-		(at 72.39 100.33 0)
+		(at 72.39 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6951,12 +7815,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "3e398320-3cce-490f-a9af-3cdd922c1efe")
+		(uuid "83d08410-f92f-4a73-8632-0bac49d89dc1")
 	)
 	(global_label
 		"I2C2_SCL"
 		(shape passive)
-		(at 72.39 118.11 0)
+		(at 72.39 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6964,12 +7828,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "2837c00d-7c57-4719-b153-93dbb7025ab8")
+		(uuid "bb12bc5f-2546-4ce6-8172-bcfe0e8673bc")
 	)
 	(global_label
 		"I2C2_SDA"
 		(shape passive)
-		(at 72.39 120.65 0)
+		(at 72.39 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6977,12 +7841,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "a35ad800-0339-47ee-b05b-62ed6b612658")
+		(uuid "39d30eb0-0da2-475d-987d-15539b4c35ef")
 	)
 	(global_label
 		"I2C1_SDA"
 		(shape passive)
-		(at 191.77 95.25 0)
+		(at 191.77 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6990,12 +7854,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "22d3835d-3dc2-4d03-980e-90af199ca825")
+		(uuid "f623a9db-fb45-4d16-a310-bf650a119587")
 	)
 	(global_label
 		"I2C1_SCL"
 		(shape passive)
-		(at 191.77 97.79 0)
+		(at 191.77 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7003,12 +7867,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "97a89804-eb0b-4420-b918-40335afd5db2")
+		(uuid "37271cdb-5946-4614-b152-ec2b3a47267e")
 	)
 	(global_label
 		"GNSS_TX"
 		(shape passive)
-		(at 191.77 115.57 0)
+		(at 191.77 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7016,10 +7880,23 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "cd9ce17b-9080-42e0-bc07-7cfb411ad061")
+		(uuid "6114f9c6-ae54-4b05-a18a-fd715afaca25")
 	)
 	(global_label
 		"GNSS_RX"
+		(shape passive)
+		(at 191.77 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify right bottom)
+		)
+		(uuid "e4843d80-c986-4088-a472-5541b071b570")
+	)
+	(global_label
+		"ALARM_LED"
 		(shape passive)
 		(at 191.77 118.11 0)
 		(effects
@@ -7029,10 +7906,23 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "5c2aafe1-3656-406e-ade3-dac8f2e03fc9")
+		(uuid "9e7afe41-066a-4a51-ad87-d73200a540f1")
 	)
 	(global_label
-		"ALARM_LED"
+		"BUZZ"
+		(shape passive)
+		(at 191.77 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify right bottom)
+		)
+		(uuid "d84f45d6-6fb3-4a11-97fb-21ed9c7ef2d9")
+	)
+	(global_label
+		"KEY2"
 		(shape passive)
 		(at 191.77 123.19 0)
 		(effects
@@ -7042,10 +7932,10 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "0811702f-46d7-4296-abef-5720f99e978d")
+		(uuid "24fe5de2-e9a8-451b-bab4-182260cb7fcb")
 	)
 	(global_label
-		"BUZZ"
+		"KEY1"
 		(shape passive)
 		(at 191.77 125.73 0)
 		(effects
@@ -7055,38 +7945,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "a109b825-eef7-4739-9c88-5391d3fc5004")
-	)
-	(global_label
-		"KEY2"
-		(shape passive)
-		(at 191.77 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-			(justify right bottom)
-		)
-		(uuid "33ccdb90-b31b-45af-8594-6d81eac418fe")
-	)
-	(global_label
-		"KEY1"
-		(shape passive)
-		(at 191.77 130.81 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-			(justify right bottom)
-		)
-		(uuid "2526b1d3-fd98-4da6-85f5-99a01fe0c3df")
+		(uuid "d15d9b0c-c52b-475f-9ea0-36397117290e")
 	)
 	(global_label
 		"GNSS_TX"
 		(shape passive)
-		(at 52.07 172.72 0)
+		(at 52.07 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7094,12 +7958,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "ce163a3c-63b7-47cf-a65e-dff712516d86")
+		(uuid "60eb4ab4-b57d-4978-a6a8-137473df8bb4")
 	)
 	(global_label
 		"GNSS_RX"
 		(shape passive)
-		(at 52.07 175.26 0)
+		(at 52.07 160.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7107,12 +7971,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "d1e9be5d-e836-4a5b-aa62-bcd5a086c37e")
+		(uuid "5b742bd7-5da6-4a62-9b81-2c570b06f1aa")
 	)
 	(global_label
 		"I2C1_SCL"
 		(shape passive)
-		(at 111.76 167.64 0)
+		(at 111.76 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7120,12 +7984,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "be9967fd-a4a0-40c7-aef8-449505e3fdf6")
+		(uuid "05b7a5eb-b514-4ded-95c4-196a1948fc14")
 	)
 	(global_label
 		"I2C1_SDA"
 		(shape passive)
-		(at 111.76 170.18 0)
+		(at 111.76 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7133,12 +7997,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "aa04b0c3-669f-4234-81b5-675b38755ac3")
+		(uuid "ef990345-aa16-4806-aa38-9472de2add22")
 	)
 	(global_label
 		"I2C2_SCL"
 		(shape passive)
-		(at 172.72 172.72 0)
+		(at 172.72 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7146,12 +8010,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "34aa9f1d-ad4e-4d58-a3fa-781e314ddb28")
+		(uuid "f428ac48-143d-48b1-9233-df07cbcf57f4")
 	)
 	(global_label
 		"I2C2_SDA"
 		(shape passive)
-		(at 172.72 175.26 0)
+		(at 172.72 160.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7159,12 +8023,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "4950a86b-62e4-4c8d-8a15-cf2aca00e33c")
+		(uuid "dbc217e4-643a-424b-a825-1166ce8a8f75")
 	)
 	(global_label
 		"DBG_TX"
 		(shape passive)
-		(at 232.41 170.18 0)
+		(at 232.41 154.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7172,12 +8036,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "441b7225-3218-4606-953a-5101ec7afd85")
+		(uuid "5a91583c-056c-4965-af22-2245fa23f669")
 	)
 	(global_label
 		"DBG_RX"
 		(shape passive)
-		(at 232.41 172.72 0)
+		(at 232.41 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7185,12 +8049,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "ddbb507e-d6a8-4471-9b49-e014f6bed310")
+		(uuid "88d99b6c-87b1-4b6c-a36f-4590f24a146b")
 	)
 	(global_label
 		"BUZZ"
 		(shape passive)
-		(at 292.1 172.72 0)
+		(at 292.1 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7198,12 +8062,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "a9e5607a-50a9-4fa1-a040-ad7733f0a747")
+		(uuid "47fa318d-eee4-4fe5-9917-8f7fa8d7815c")
 	)
 	(global_label
 		"LED1_A"
 		(shape passive)
-		(at 229.87 220.98 0)
+		(at 270.51 238.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7211,12 +8075,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "98f3b11c-435f-4ce5-be13-663efbb5e4fe")
+		(uuid "21259b7e-83a1-43f2-9f53-abfdf5024c52")
 	)
 	(global_label
 		"ALARM_LED"
 		(shape passive)
-		(at 320.04 208.28 0)
+		(at 350.52 226.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7224,12 +8088,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "093d0143-bc23-49c5-82f2-9e5cbe49d006")
+		(uuid "8630daa9-0043-44ad-a10e-d967411c5d56")
 	)
 	(global_label
 		"LED2_A"
 		(shape passive)
-		(at 320.04 220.98 0)
+		(at 350.52 238.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7237,12 +8101,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "93d635b7-a2a5-43e7-848c-48cb877bf72b")
+		(uuid "d49d7f3b-cfa2-4946-afc1-0517073c27c4")
 	)
 	(global_label
 		"I2C1_SCL"
 		(shape passive)
-		(at 59.69 243.84 0)
+		(at 115.57 255.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7250,12 +8114,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f10e14d5-03ef-40ec-a766-224005445f4c")
+		(uuid "9b3fc57c-b7cd-4cbe-9c10-257d7a442eff")
 	)
 	(global_label
 		"I2C1_SDA"
 		(shape passive)
-		(at 105.41 243.84 0)
+		(at 160.02 255.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7263,12 +8127,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ef5b6a3c-2055-4218-8050-aaf58c0a30f3")
+		(uuid "9b8f4303-7291-4210-9023-244fa2a4c144")
 	)
 	(global_label
 		"I2C2_SCL"
 		(shape passive)
-		(at 149.86 243.84 0)
+		(at 204.47 255.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7276,12 +8140,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "2a9bf04d-6fd8-4332-ab55-8b4dc08e8783")
+		(uuid "9e885b62-0c67-4129-8574-14d9d596674f")
 	)
 	(global_label
 		"I2C2_SDA"
 		(shape passive)
-		(at 195.58 243.84 0)
+		(at 250.19 255.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7289,12 +8153,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "266b5221-6bcc-4f15-b896-96fe5044f97a")
+		(uuid "bd697cdc-c5ab-4ca8-9649-ff50d98e9238")
 	)
 	(global_label
 		"LED1_A"
 		(shape passive)
-		(at 269.24 214.63 0)
+		(at 303.53 232.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7302,12 +8166,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "e801b5fc-0415-4f7f-8c08-d05397f7f517")
+		(uuid "3d2268b8-e137-418a-b281-c84544b95284")
 	)
 	(global_label
 		"LED2_A"
 		(shape passive)
-		(at 358.14 214.63 0)
+		(at 383.54 232.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7315,12 +8179,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "093b142e-d281-428d-b3ca-b539d30ceac4")
+		(uuid "65ef7fd2-90f4-4244-8b9b-2f3e26bc3a82")
 	)
 	(global_label
 		"KEY1"
 		(shape passive)
-		(at 237.49 250.19 0)
+		(at 281.94 195.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7328,12 +8192,12 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "d5efc4b7-b881-4478-a004-98b3cdefaade")
+		(uuid "b5001b69-af53-4d11-a280-720be9bef0ea")
 	)
 	(global_label
 		"KEY2"
 		(shape passive)
-		(at 287.02 250.19 0)
+		(at 332.74 195.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7341,20 +8205,32 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "a8bded3a-b754-4c62-ad76-b7b772c42f1a")
+		(uuid "d01759c8-e5ab-475c-82ef-d86dabb1d7f3")
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 72.39 128.27 0)
+		(at 72.39 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "d4a07ba0-5d3e-4a54-8757-5eeffc7cabab")
+		(uuid "28216ab3-8352-4d87-bc9e-c00fc3e698e6")
 		(property
 			"Reference"
 			"#FLG01"
+			(at 72.39 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Value"
+			"PWR_FLAG"
 			(at 72.39 125.73 0)
 			(effects
 				(font
@@ -7365,21 +8241,9 @@
 			)
 		)
 		(property
-			"Value"
-			"PWR_FLAG"
-			(at 72.39 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-				(hide yes)
-			)
-		)
-		(property
 			"Footprint"
 			""
-			(at 72.39 128.27 0)
+			(at 72.39 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7391,7 +8255,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 72.39 128.27 0)
+			(at 72.39 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7403,7 +8267,7 @@
 		(property
 			"Description"
 			""
-			(at 72.39 128.27 0)
+			(at 72.39 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7414,13 +8278,13 @@
 		)
 		(pin
 			"1"
-			(uuid "a31b9971-128b-49a3-a25e-043758e7bd74")
+			(uuid "8242c6d9-38c6-4bcc-924f-ae09142ca2ab")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#FLG01")
 					(unit 1)
 				)
@@ -7429,17 +8293,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 69.85 128.27 0)
+		(at 69.85 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9c695702-472a-435d-85df-b30d864429ba")
+		(uuid "101302dd-6803-4854-981d-38abf9dd61c5")
 		(property
 			"Reference"
 			"#PWR02"
-			(at 69.85 134.62 0)
+			(at 69.85 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7451,7 +8315,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 69.85 133.35 0)
+			(at 69.85 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7462,7 +8326,7 @@
 		(property
 			"Footprint"
 			""
-			(at 69.85 128.27 0)
+			(at 69.85 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7474,7 +8338,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 69.85 128.27 0)
+			(at 69.85 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7486,7 +8350,7 @@
 		(property
 			"Description"
 			""
-			(at 69.85 128.27 0)
+			(at 69.85 123.19 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7497,13 +8361,13 @@
 		)
 		(pin
 			"1"
-			(uuid "7e7db6a4-3a71-45d9-853b-a5272f42176b")
+			(uuid "e5a64d43-12fe-4249-9998-ca0f890767e1")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR02")
 					(unit 1)
 				)
@@ -7512,17 +8376,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 72.39 130.81 0)
+		(at 72.39 125.73 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e73393b0-1d02-4777-acbf-425946359055")
+		(uuid "06dc7724-1400-443d-948b-ec1c86d49918")
 		(property
 			"Reference"
 			"#PWR03"
-			(at 72.39 137.16 0)
+			(at 72.39 132.08 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7534,7 +8398,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 72.39 135.89 0)
+			(at 72.39 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7545,7 +8409,7 @@
 		(property
 			"Footprint"
 			""
-			(at 72.39 130.81 0)
+			(at 72.39 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7557,7 +8421,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 72.39 130.81 0)
+			(at 72.39 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7569,7 +8433,7 @@
 		(property
 			"Description"
 			""
-			(at 72.39 130.81 0)
+			(at 72.39 125.73 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7580,13 +8444,13 @@
 		)
 		(pin
 			"1"
-			(uuid "0bd3828a-9f15-4df2-ad96-f2d7190d5df1")
+			(uuid "9b0530f3-af02-4d9d-8595-cb4ec8c13035")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR03")
 					(unit 1)
 				)
@@ -7595,17 +8459,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 191.77 85.09 0)
+		(at 191.77 80.01 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "60d4c330-bbe8-4976-818f-573500243524")
+		(uuid "11558a41-fec7-4926-be18-d1db872de602")
 		(property
 			"Reference"
 			"#PWR04"
-			(at 191.77 91.44 0)
+			(at 191.77 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7617,7 +8481,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 191.77 90.17 0)
+			(at 191.77 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7628,7 +8492,7 @@
 		(property
 			"Footprint"
 			""
-			(at 191.77 85.09 0)
+			(at 191.77 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7640,7 +8504,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 191.77 85.09 0)
+			(at 191.77 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7652,7 +8516,7 @@
 		(property
 			"Description"
 			""
-			(at 191.77 85.09 0)
+			(at 191.77 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7663,13 +8527,13 @@
 		)
 		(pin
 			"1"
-			(uuid "8b98adca-543a-445c-969d-585ceacdc862")
+			(uuid "31467f4f-fe02-4170-8b29-4e0c53699b17")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR04")
 					(unit 1)
 				)
@@ -7678,17 +8542,17 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 191.77 87.63 0)
+		(at 191.77 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7e0c68ae-2218-46da-8c73-287e02cbda0a")
+		(uuid "0bcfaf50-08ee-4fad-bec0-fa27a723338f")
 		(property
 			"Reference"
 			"#PWR05"
-			(at 191.77 91.44 0)
+			(at 191.77 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7700,7 +8564,7 @@
 		(property
 			"Value"
 			"+5V"
-			(at 191.77 82.55 0)
+			(at 191.77 77.47 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7711,7 +8575,7 @@
 		(property
 			"Footprint"
 			""
-			(at 191.77 87.63 0)
+			(at 191.77 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7723,7 +8587,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 191.77 87.63 0)
+			(at 191.77 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7735,7 +8599,7 @@
 		(property
 			"Description"
 			""
-			(at 191.77 87.63 0)
+			(at 191.77 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7746,13 +8610,13 @@
 		)
 		(pin
 			"1"
-			(uuid "9711c62a-5a5b-4b3a-a459-7616f2093edf")
+			(uuid "f3bc6333-8930-43d8-b2e8-e02e16345d36")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR05")
 					(unit 1)
 				)
@@ -7761,17 +8625,17 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 52.07 167.64 0)
+		(at 52.07 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f9ac7ad0-6b96-4ddc-99fb-ea07a2ed4645")
+		(uuid "28934893-4e23-42cf-b72c-7c83a372e305")
 		(property
 			"Reference"
 			"#PWR06"
-			(at 52.07 171.45 0)
+			(at 52.07 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7783,7 +8647,7 @@
 		(property
 			"Value"
 			"+3V3"
-			(at 52.07 162.56 0)
+			(at 52.07 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7794,7 +8658,7 @@
 		(property
 			"Footprint"
 			""
-			(at 52.07 167.64 0)
+			(at 52.07 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7806,7 +8670,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 52.07 167.64 0)
+			(at 52.07 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7818,7 +8682,7 @@
 		(property
 			"Description"
 			""
-			(at 52.07 167.64 0)
+			(at 52.07 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7829,13 +8693,13 @@
 		)
 		(pin
 			"1"
-			(uuid "9af137c2-27f8-4beb-b4b7-0bba2e0dccf7")
+			(uuid "04439caa-e195-4496-b231-8d3f1b2114b2")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR06")
 					(unit 1)
 				)
@@ -7844,17 +8708,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 52.07 170.18 0)
+		(at 52.07 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "38a3f7c5-b313-4fe9-91cd-b049bb6c4767")
+		(uuid "c091b6dd-5315-44b4-a7df-2ad2f33cc7bd")
 		(property
 			"Reference"
 			"#PWR07"
-			(at 52.07 176.53 0)
+			(at 52.07 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7866,7 +8730,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 52.07 175.26 0)
+			(at 52.07 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7877,7 +8741,7 @@
 		(property
 			"Footprint"
 			""
-			(at 52.07 170.18 0)
+			(at 52.07 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7889,7 +8753,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 52.07 170.18 0)
+			(at 52.07 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7901,7 +8765,7 @@
 		(property
 			"Description"
 			""
-			(at 52.07 170.18 0)
+			(at 52.07 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7912,13 +8776,13 @@
 		)
 		(pin
 			"1"
-			(uuid "9c66ae90-2ba1-4bc0-b383-3bbd64637e57")
+			(uuid "12fa0648-a0a8-440c-b20c-98d5313e88ea")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR07")
 					(unit 1)
 				)
@@ -7927,17 +8791,17 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 111.76 162.56 0)
+		(at 111.76 147.32 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "07537872-58dd-46a4-817f-e6c9deb85e0a")
+		(uuid "37b4a58f-c381-4e56-b5a9-6d4be1cbcb1f")
 		(property
 			"Reference"
 			"#PWR08"
-			(at 111.76 166.37 0)
+			(at 111.76 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7949,7 +8813,7 @@
 		(property
 			"Value"
 			"+3V3"
-			(at 111.76 157.48 0)
+			(at 111.76 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7960,7 +8824,7 @@
 		(property
 			"Footprint"
 			""
-			(at 111.76 162.56 0)
+			(at 111.76 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7972,7 +8836,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 111.76 162.56 0)
+			(at 111.76 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7984,7 +8848,7 @@
 		(property
 			"Description"
 			""
-			(at 111.76 162.56 0)
+			(at 111.76 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7995,13 +8859,13 @@
 		)
 		(pin
 			"1"
-			(uuid "170a8953-45fc-438d-9520-94ae62f16eae")
+			(uuid "d4e445e5-a6ec-47a1-9934-f6d22b4bf21c")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR08")
 					(unit 1)
 				)
@@ -8010,17 +8874,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 111.76 165.1 0)
+		(at 111.76 149.86 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "175600d9-6c05-48e7-b7ce-6eef7846941e")
+		(uuid "30ba7fae-7789-45e7-8152-7e83ccd986f8")
 		(property
 			"Reference"
 			"#PWR09"
-			(at 111.76 171.45 0)
+			(at 111.76 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8032,7 +8896,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 111.76 170.18 0)
+			(at 111.76 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8043,7 +8907,7 @@
 		(property
 			"Footprint"
 			""
-			(at 111.76 165.1 0)
+			(at 111.76 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8055,7 +8919,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 111.76 165.1 0)
+			(at 111.76 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8067,7 +8931,7 @@
 		(property
 			"Description"
 			""
-			(at 111.76 165.1 0)
+			(at 111.76 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8078,13 +8942,13 @@
 		)
 		(pin
 			"1"
-			(uuid "facead1f-2c74-4a24-b120-5482d1255a48")
+			(uuid "12630b0a-0e67-41bf-983c-4eeda7447726")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR09")
 					(unit 1)
 				)
@@ -8093,17 +8957,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 111.76 177.8 0)
+		(at 111.76 162.56 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a69b59aa-ceb9-4d79-864b-1398172126b2")
+		(uuid "ac692dbc-2ff2-4e87-b823-3deeaa16020b")
 		(property
 			"Reference"
 			"#PWR10"
-			(at 111.76 184.15 0)
+			(at 111.76 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8115,7 +8979,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 111.76 182.88 0)
+			(at 111.76 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8126,7 +8990,7 @@
 		(property
 			"Footprint"
 			""
-			(at 111.76 177.8 0)
+			(at 111.76 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8138,7 +9002,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 111.76 177.8 0)
+			(at 111.76 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8150,7 +9014,7 @@
 		(property
 			"Description"
 			""
-			(at 111.76 177.8 0)
+			(at 111.76 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8161,13 +9025,13 @@
 		)
 		(pin
 			"1"
-			(uuid "26e3e6bf-4d4a-4fec-8657-faa9397e9a31")
+			(uuid "96337636-c0af-4841-8d5e-645b6896b5ac")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR10")
 					(unit 1)
 				)
@@ -8176,17 +9040,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 172.72 167.64 0)
+		(at 172.72 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "950a269d-c6af-4ace-866a-7ced30d8a198")
+		(uuid "fee7b050-b79d-45e7-a27c-60ee0268d651")
 		(property
 			"Reference"
 			"#PWR11"
-			(at 172.72 173.99 0)
+			(at 172.72 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8198,7 +9062,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 172.72 172.72 0)
+			(at 172.72 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8209,7 +9073,7 @@
 		(property
 			"Footprint"
 			""
-			(at 172.72 167.64 0)
+			(at 172.72 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8221,7 +9085,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 172.72 167.64 0)
+			(at 172.72 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8233,7 +9097,7 @@
 		(property
 			"Description"
 			""
-			(at 172.72 167.64 0)
+			(at 172.72 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8244,13 +9108,13 @@
 		)
 		(pin
 			"1"
-			(uuid "6ff5c485-56a6-41b4-baab-e46324ae3ea4")
+			(uuid "11b9fac0-94fa-4da9-be53-aeaadc2102cb")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR11")
 					(unit 1)
 				)
@@ -8259,17 +9123,17 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 172.72 170.18 0)
+		(at 172.72 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f8764d62-fac2-48e1-a3d4-1e862a5d99e0")
+		(uuid "7fda3de0-1d3f-4744-bdaa-767975514815")
 		(property
 			"Reference"
 			"#PWR12"
-			(at 172.72 173.99 0)
+			(at 172.72 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8281,7 +9145,7 @@
 		(property
 			"Value"
 			"+3V3"
-			(at 172.72 165.1 0)
+			(at 172.72 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8292,7 +9156,7 @@
 		(property
 			"Footprint"
 			""
-			(at 172.72 170.18 0)
+			(at 172.72 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8304,7 +9168,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 172.72 170.18 0)
+			(at 172.72 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8316,7 +9180,7 @@
 		(property
 			"Description"
 			""
-			(at 172.72 170.18 0)
+			(at 172.72 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8327,13 +9191,13 @@
 		)
 		(pin
 			"1"
-			(uuid "0f65498b-d973-4f4d-819b-e27c482a768a")
+			(uuid "8ad78af2-4c09-4e75-aea2-a2cc30a48f07")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR12")
 					(unit 1)
 				)
@@ -8342,17 +9206,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 232.41 167.64 0)
+		(at 232.41 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f7bbfc8b-fa87-4502-a5f4-19ed7b7629cd")
+		(uuid "6daf291a-a682-441d-b03e-8606ceb19635")
 		(property
 			"Reference"
 			"#PWR13"
-			(at 232.41 173.99 0)
+			(at 232.41 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8364,7 +9228,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 232.41 172.72 0)
+			(at 232.41 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8375,7 +9239,7 @@
 		(property
 			"Footprint"
 			""
-			(at 232.41 167.64 0)
+			(at 232.41 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8387,7 +9251,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 232.41 167.64 0)
+			(at 232.41 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8399,7 +9263,7 @@
 		(property
 			"Description"
 			""
-			(at 232.41 167.64 0)
+			(at 232.41 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8410,13 +9274,13 @@
 		)
 		(pin
 			"1"
-			(uuid "70432453-6860-41c8-8d98-52581692c28e")
+			(uuid "dfcc221f-8671-4f27-8f98-1e4f2577d770")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR13")
 					(unit 1)
 				)
@@ -8425,17 +9289,17 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 292.1 167.64 0)
+		(at 292.1 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e6d6ad3b-d8f7-4310-966e-0990f6681247")
+		(uuid "36387193-19b3-4961-8b5b-51a25657a6a0")
 		(property
 			"Reference"
 			"#PWR14"
-			(at 292.1 171.45 0)
+			(at 292.1 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8447,7 +9311,7 @@
 		(property
 			"Value"
 			"+3V3"
-			(at 292.1 162.56 0)
+			(at 292.1 147.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8458,7 +9322,7 @@
 		(property
 			"Footprint"
 			""
-			(at 292.1 167.64 0)
+			(at 292.1 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8470,7 +9334,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 292.1 167.64 0)
+			(at 292.1 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8482,7 +9346,7 @@
 		(property
 			"Description"
 			""
-			(at 292.1 167.64 0)
+			(at 292.1 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8493,13 +9357,13 @@
 		)
 		(pin
 			"1"
-			(uuid "aa257bfb-cfed-42dc-bf0d-cbed94b7aadd")
+			(uuid "b3572fad-856a-4fda-8800-122e907a7188")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR14")
 					(unit 1)
 				)
@@ -8508,17 +9372,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 292.1 170.18 0)
+		(at 292.1 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "6236606f-65ad-4417-b734-9624d739c9d1")
+		(uuid "4bbfc6ca-187a-426d-8d2e-2485f9aa9558")
 		(property
 			"Reference"
 			"#PWR15"
-			(at 292.1 176.53 0)
+			(at 292.1 161.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8530,7 +9394,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 292.1 175.26 0)
+			(at 292.1 160.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8541,7 +9405,7 @@
 		(property
 			"Footprint"
 			""
-			(at 292.1 170.18 0)
+			(at 292.1 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8553,7 +9417,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 292.1 170.18 0)
+			(at 292.1 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8565,7 +9429,7 @@
 		(property
 			"Description"
 			""
-			(at 292.1 170.18 0)
+			(at 292.1 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8576,13 +9440,13 @@
 		)
 		(pin
 			"1"
-			(uuid "c783c493-c479-44bd-a6c5-0f88cc6d152d")
+			(uuid "41f37588-228c-4ccd-a8e5-1c1175f25b1e")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR15")
 					(unit 1)
 				)
@@ -8591,17 +9455,17 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 351.79 170.18 0)
+		(at 351.79 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "bcfe8e24-7dc0-486c-8789-3e9f2d0ee347")
+		(uuid "27faf620-92cf-4f44-a8e4-487077bde1df")
 		(property
 			"Reference"
 			"#FLG16"
-			(at 351.79 167.64 0)
+			(at 351.79 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8613,7 +9477,7 @@
 		(property
 			"Value"
 			"PWR_FLAG"
-			(at 351.79 172.72 0)
+			(at 351.79 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8625,7 +9489,7 @@
 		(property
 			"Footprint"
 			""
-			(at 351.79 170.18 0)
+			(at 351.79 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8637,7 +9501,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 351.79 170.18 0)
+			(at 351.79 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8649,7 +9513,7 @@
 		(property
 			"Description"
 			""
-			(at 351.79 170.18 0)
+			(at 351.79 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8660,13 +9524,13 @@
 		)
 		(pin
 			"1"
-			(uuid "b29c2246-476f-49ae-b5f2-f850d9610064")
+			(uuid "6dd37dfa-a8b2-42cd-b4bd-473380586451")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#FLG16")
 					(unit 1)
 				)
@@ -8675,17 +9539,17 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 349.25 170.18 0)
+		(at 349.25 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5e1df7ef-679b-423f-8825-a8feaa125365")
+		(uuid "72fbffb6-4f2c-459d-bacb-200c891b310e")
 		(property
 			"Reference"
 			"#PWR17"
-			(at 349.25 173.99 0)
+			(at 349.25 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8697,7 +9561,7 @@
 		(property
 			"Value"
 			"+5V"
-			(at 349.25 165.1 0)
+			(at 349.25 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8708,7 +9572,7 @@
 		(property
 			"Footprint"
 			""
-			(at 349.25 170.18 0)
+			(at 349.25 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8720,7 +9584,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 349.25 170.18 0)
+			(at 349.25 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8732,7 +9596,7 @@
 		(property
 			"Description"
 			""
-			(at 349.25 170.18 0)
+			(at 349.25 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8743,13 +9607,13 @@
 		)
 		(pin
 			"1"
-			(uuid "9852103c-3fdd-4297-ad2f-97ddff848cf2")
+			(uuid "474c95bf-d416-4379-bb1f-64364c7f1b96")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR17")
 					(unit 1)
 				)
@@ -8758,17 +9622,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 351.79 172.72 0)
+		(at 351.79 157.48 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e2bea3b7-c656-4a6d-85ae-63cfcf6498fe")
+		(uuid "ac26a6de-9322-4145-b317-9280658412b1")
 		(property
 			"Reference"
 			"#PWR18"
-			(at 351.79 179.07 0)
+			(at 351.79 163.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8780,7 +9644,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 351.79 177.8 0)
+			(at 351.79 162.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8791,7 +9655,7 @@
 		(property
 			"Footprint"
 			""
-			(at 351.79 172.72 0)
+			(at 351.79 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8803,7 +9667,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 351.79 172.72 0)
+			(at 351.79 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8815,7 +9679,7 @@
 		(property
 			"Description"
 			""
-			(at 351.79 172.72 0)
+			(at 351.79 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8826,13 +9690,13 @@
 		)
 		(pin
 			"1"
-			(uuid "fabc6dcd-106b-43af-9f98-3c5097b84a5a")
+			(uuid "5b29cc61-bff7-4c3c-b3ef-5dbee9d28cd2")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR18")
 					(unit 1)
 				)
@@ -8841,17 +9705,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 59.69 224.79 0)
+		(at 59.69 242.57 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "52ed60ef-3f2a-4318-bcfc-a9cb310050e9")
+		(uuid "67a89e59-6e7f-4c74-871b-ac57369f2a4a")
 		(property
 			"Reference"
 			"#PWR19"
-			(at 59.69 231.14 0)
+			(at 59.69 248.92 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8863,7 +9727,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 59.69 229.87 0)
+			(at 59.69 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8874,7 +9738,7 @@
 		(property
 			"Footprint"
 			""
-			(at 59.69 224.79 0)
+			(at 59.69 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8886,7 +9750,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 59.69 224.79 0)
+			(at 59.69 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8898,7 +9762,7 @@
 		(property
 			"Description"
 			""
-			(at 59.69 224.79 0)
+			(at 59.69 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8909,13 +9773,13 @@
 		)
 		(pin
 			"1"
-			(uuid "4762f8bd-f878-4737-8d29-9004a7978406")
+			(uuid "c7504e28-60dd-4e86-ba09-799732154ef0")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR19")
 					(unit 1)
 				)
@@ -8924,17 +9788,17 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 69.85 214.63 0)
+		(at 69.85 232.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9fee6b81-b373-416b-a8d0-bd7f4fb0d71c")
+		(uuid "b0421bb6-d69a-402e-a1cc-0d0615cc2689")
 		(property
 			"Reference"
 			"#PWR20"
-			(at 69.85 218.44 0)
+			(at 69.85 236.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8946,7 +9810,7 @@
 		(property
 			"Value"
 			"+3V3"
-			(at 69.85 209.55 0)
+			(at 69.85 227.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8957,7 +9821,7 @@
 		(property
 			"Footprint"
 			""
-			(at 69.85 214.63 0)
+			(at 69.85 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8969,7 +9833,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 69.85 214.63 0)
+			(at 69.85 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8981,7 +9845,7 @@
 		(property
 			"Description"
 			""
-			(at 69.85 214.63 0)
+			(at 69.85 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8992,13 +9856,13 @@
 		)
 		(pin
 			"1"
-			(uuid "32cc5b3d-9842-4882-af68-42249ce4a84e")
+			(uuid "8b50023a-faec-4abd-8b04-9ed250bc71d0")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR20")
 					(unit 1)
 				)
@@ -9007,17 +9871,17 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 49.53 214.63 0)
+		(at 49.53 232.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b6d47b23-73f6-4686-9b08-f33d3b65aecb")
+		(uuid "fbabb2e8-284c-43f8-8e2c-08d8b66f32ae")
 		(property
 			"Reference"
 			"#PWR21"
-			(at 49.53 218.44 0)
+			(at 49.53 236.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9029,7 +9893,7 @@
 		(property
 			"Value"
 			"+5V"
-			(at 49.53 209.55 0)
+			(at 49.53 227.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9040,7 +9904,7 @@
 		(property
 			"Footprint"
 			""
-			(at 49.53 214.63 0)
+			(at 49.53 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9052,7 +9916,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 49.53 214.63 0)
+			(at 49.53 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9064,7 +9928,7 @@
 		(property
 			"Description"
 			""
-			(at 49.53 214.63 0)
+			(at 49.53 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9075,13 +9939,13 @@
 		)
 		(pin
 			"1"
-			(uuid "8c4438ec-92af-413f-bfc5-b05dde990cea")
+			(uuid "371d3067-1e60-4055-8e8d-c72d37c2ceb0")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR21")
 					(unit 1)
 				)
@@ -9090,17 +9954,17 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 110.49 208.28 0)
+		(at 149.86 226.06 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a643df9d-bd53-4f0a-b172-73a4a4f500a6")
+		(uuid "cc978bff-e16a-46ab-8118-bfcd4b5746b7")
 		(property
 			"Reference"
 			"#PWR22"
-			(at 110.49 212.09 0)
+			(at 149.86 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9112,7 +9976,7 @@
 		(property
 			"Value"
 			"+5V"
-			(at 110.49 203.2 0)
+			(at 149.86 220.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9123,7 +9987,7 @@
 		(property
 			"Footprint"
 			""
-			(at 110.49 208.28 0)
+			(at 149.86 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9135,7 +9999,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 110.49 208.28 0)
+			(at 149.86 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9147,7 +10011,7 @@
 		(property
 			"Description"
 			""
-			(at 110.49 208.28 0)
+			(at 149.86 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9158,13 +10022,13 @@
 		)
 		(pin
 			"1"
-			(uuid "aa835803-dd6e-41bc-95e4-22e73ca2f63f")
+			(uuid "8f201650-66b2-49e3-85c2-717c4e09e0e5")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR22")
 					(unit 1)
 				)
@@ -9173,17 +10037,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 110.49 220.98 0)
+		(at 149.86 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "64bd9b08-2d8d-4860-b47d-030269543ff3")
+		(uuid "31d011b5-62fe-4c65-a262-66c68318ff4d")
 		(property
 			"Reference"
 			"#PWR23"
-			(at 110.49 227.33 0)
+			(at 149.86 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9195,7 +10059,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 110.49 226.06 0)
+			(at 149.86 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9206,7 +10070,7 @@
 		(property
 			"Footprint"
 			""
-			(at 110.49 220.98 0)
+			(at 149.86 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9218,7 +10082,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 110.49 220.98 0)
+			(at 149.86 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9230,7 +10094,7 @@
 		(property
 			"Description"
 			""
-			(at 110.49 220.98 0)
+			(at 149.86 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9241,13 +10105,13 @@
 		)
 		(pin
 			"1"
-			(uuid "f140a570-5c35-4295-9c89-131cc393039e")
+			(uuid "5a0b1c06-b971-4cb4-aa48-999db899daf7")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR23")
 					(unit 1)
 				)
@@ -9256,17 +10120,17 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 149.86 208.28 0)
+		(at 190.5 226.06 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2aacb78c-ac9c-47c2-895d-1792b18530ad")
+		(uuid "60a3ffed-8d5e-4813-9807-4460dabd0626")
 		(property
 			"Reference"
 			"#PWR24"
-			(at 149.86 212.09 0)
+			(at 190.5 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9278,7 +10142,7 @@
 		(property
 			"Value"
 			"+3V3"
-			(at 149.86 203.2 0)
+			(at 190.5 220.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9289,7 +10153,7 @@
 		(property
 			"Footprint"
 			""
-			(at 149.86 208.28 0)
+			(at 190.5 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9301,7 +10165,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 149.86 208.28 0)
+			(at 190.5 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9313,7 +10177,7 @@
 		(property
 			"Description"
 			""
-			(at 149.86 208.28 0)
+			(at 190.5 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9324,13 +10188,13 @@
 		)
 		(pin
 			"1"
-			(uuid "fd025003-b2b8-4495-b538-c5c71e19f2f3")
+			(uuid "6ba7c945-c0a8-4e51-b1a6-9cd32e806d2a")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR24")
 					(unit 1)
 				)
@@ -9339,17 +10203,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 149.86 220.98 0)
+		(at 190.5 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3b88e732-66cd-462f-8e8d-d3c445190113")
+		(uuid "0d997b76-aeb3-4a73-90a1-5da730fd33e4")
 		(property
 			"Reference"
 			"#PWR25"
-			(at 149.86 227.33 0)
+			(at 190.5 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9361,7 +10225,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 149.86 226.06 0)
+			(at 190.5 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9372,7 +10236,7 @@
 		(property
 			"Footprint"
 			""
-			(at 149.86 220.98 0)
+			(at 190.5 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9384,7 +10248,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 149.86 220.98 0)
+			(at 190.5 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9396,7 +10260,7 @@
 		(property
 			"Description"
 			""
-			(at 149.86 220.98 0)
+			(at 190.5 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9407,13 +10271,13 @@
 		)
 		(pin
 			"1"
-			(uuid "b2980198-1d46-421e-8547-38fc2b52f882")
+			(uuid "88495adb-11a0-45b4-bd7e-79f18e8e44ed")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR25")
 					(unit 1)
 				)
@@ -9422,17 +10286,17 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 190.5 208.28 0)
+		(at 229.87 226.06 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a32e3cad-3267-401a-af1b-55e0eb0dbcde")
+		(uuid "f8b7b868-c30c-4892-8bb3-4bca6d650628")
 		(property
 			"Reference"
 			"#PWR26"
-			(at 190.5 212.09 0)
+			(at 229.87 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9444,7 +10308,7 @@
 		(property
 			"Value"
 			"+3V3"
-			(at 190.5 203.2 0)
+			(at 229.87 220.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9455,7 +10319,7 @@
 		(property
 			"Footprint"
 			""
-			(at 190.5 208.28 0)
+			(at 229.87 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9467,7 +10331,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 190.5 208.28 0)
+			(at 229.87 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9479,7 +10343,7 @@
 		(property
 			"Description"
 			""
-			(at 190.5 208.28 0)
+			(at 229.87 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9490,13 +10354,13 @@
 		)
 		(pin
 			"1"
-			(uuid "51d3726c-c15d-4b2b-b190-9a9971c20f23")
+			(uuid "8af3ef77-17a3-4767-9c05-cac03ac694a0")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR26")
 					(unit 1)
 				)
@@ -9505,17 +10369,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 190.5 220.98 0)
+		(at 229.87 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f3661f9a-6c33-4508-a960-90815a04ecd3")
+		(uuid "b41340f2-a033-4bed-a12b-48ced9eb188f")
 		(property
 			"Reference"
 			"#PWR27"
-			(at 190.5 227.33 0)
+			(at 229.87 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9527,7 +10391,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 190.5 226.06 0)
+			(at 229.87 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9538,7 +10402,7 @@
 		(property
 			"Footprint"
 			""
-			(at 190.5 220.98 0)
+			(at 229.87 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9550,7 +10414,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 190.5 220.98 0)
+			(at 229.87 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9562,7 +10426,7 @@
 		(property
 			"Description"
 			""
-			(at 190.5 220.98 0)
+			(at 229.87 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9573,13 +10437,13 @@
 		)
 		(pin
 			"1"
-			(uuid "fea53432-af50-441f-9e04-eb5ff801f2d2")
+			(uuid "e92e5007-8457-48b3-ae74-f02ceafeb3cf")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR27")
 					(unit 1)
 				)
@@ -9588,17 +10452,17 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 229.87 208.28 0)
+		(at 59.69 189.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3916f559-ebbf-47e0-b454-b849d9a0baa7")
+		(uuid "71636223-7097-4a50-9331-f1caccf5dc31")
 		(property
 			"Reference"
 			"#PWR28"
-			(at 229.87 212.09 0)
+			(at 59.69 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9610,7 +10474,7 @@
 		(property
 			"Value"
 			"+3V3"
-			(at 229.87 203.2 0)
+			(at 59.69 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9621,7 +10485,7 @@
 		(property
 			"Footprint"
 			""
-			(at 229.87 208.28 0)
+			(at 59.69 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9633,7 +10497,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 229.87 208.28 0)
+			(at 59.69 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9645,7 +10509,7 @@
 		(property
 			"Description"
 			""
-			(at 229.87 208.28 0)
+			(at 59.69 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9656,13 +10520,13 @@
 		)
 		(pin
 			"1"
-			(uuid "675628fa-3a43-488f-85f7-892bb68da42f")
+			(uuid "81e70ab8-5970-47a6-a043-e438213b2fa2")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR28")
 					(unit 1)
 				)
@@ -9670,18 +10534,18 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 59.69 256.54 0)
+		(lib_id "power:GND")
+		(at 59.69 201.93 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f06219d1-3a3c-4d4b-a450-33cc124206e0")
+		(uuid "cad04b62-4b4a-4839-b0af-b0c399571ce0")
 		(property
 			"Reference"
 			"#PWR29"
-			(at 59.69 260.35 0)
+			(at 59.69 208.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9692,8 +10556,8 @@
 		)
 		(property
 			"Value"
-			"+3V3"
-			(at 59.69 251.46 0)
+			"GND"
+			(at 59.69 207.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9704,7 +10568,7 @@
 		(property
 			"Footprint"
 			""
-			(at 59.69 256.54 0)
+			(at 59.69 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9716,7 +10580,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 59.69 256.54 0)
+			(at 59.69 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9728,7 +10592,7 @@
 		(property
 			"Description"
 			""
-			(at 59.69 256.54 0)
+			(at 59.69 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9739,13 +10603,13 @@
 		)
 		(pin
 			"1"
-			(uuid "733762de-6ca6-46a2-ae27-961c961db4d6")
+			(uuid "7862cd51-c600-4230-b023-94ab5451b53e")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR29")
 					(unit 1)
 				)
@@ -9754,17 +10618,17 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 105.41 256.54 0)
+		(at 119.38 189.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "64ad0026-cac0-4a7d-a3d1-bdeb0b5ce077")
+		(uuid "61bd224b-05f7-47f9-ad73-54665799be8a")
 		(property
 			"Reference"
 			"#PWR30"
-			(at 105.41 260.35 0)
+			(at 119.38 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9776,7 +10640,7 @@
 		(property
 			"Value"
 			"+3V3"
-			(at 105.41 251.46 0)
+			(at 119.38 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9787,7 +10651,7 @@
 		(property
 			"Footprint"
 			""
-			(at 105.41 256.54 0)
+			(at 119.38 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9799,7 +10663,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 105.41 256.54 0)
+			(at 119.38 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9811,7 +10675,7 @@
 		(property
 			"Description"
 			""
-			(at 105.41 256.54 0)
+			(at 119.38 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9822,13 +10686,13 @@
 		)
 		(pin
 			"1"
-			(uuid "2580dbd0-32c6-4af4-9e46-87b366f966bc")
+			(uuid "07a4f332-9bc1-40aa-bbd0-53c85a2d8d47")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR30")
 					(unit 1)
 				)
@@ -9836,18 +10700,18 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 149.86 256.54 0)
+		(lib_id "power:GND")
+		(at 119.38 201.93 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0941e669-10e1-428f-aab7-3b95a58ec288")
+		(uuid "a505258b-5879-4646-9d04-5ac11c0e1cd2")
 		(property
 			"Reference"
 			"#PWR31"
-			(at 149.86 260.35 0)
+			(at 119.38 208.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9858,8 +10722,8 @@
 		)
 		(property
 			"Value"
-			"+3V3"
-			(at 149.86 251.46 0)
+			"GND"
+			(at 119.38 207.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9870,7 +10734,7 @@
 		(property
 			"Footprint"
 			""
-			(at 149.86 256.54 0)
+			(at 119.38 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9882,7 +10746,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 149.86 256.54 0)
+			(at 119.38 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9894,7 +10758,7 @@
 		(property
 			"Description"
 			""
-			(at 149.86 256.54 0)
+			(at 119.38 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9905,13 +10769,13 @@
 		)
 		(pin
 			"1"
-			(uuid "7fbcd636-ab0d-4e8e-a508-cc26bc1b6cbe")
+			(uuid "f6942ec2-db55-4380-91e4-67312e99b1d4")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR31")
 					(unit 1)
 				)
@@ -9920,17 +10784,17 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 195.58 256.54 0)
+		(at 180.34 189.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4cbd943e-ae05-4655-954a-5d62d900c924")
+		(uuid "5f0aacc7-ae2a-4589-b54d-161c19c70e89")
 		(property
 			"Reference"
 			"#PWR32"
-			(at 195.58 260.35 0)
+			(at 180.34 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9942,7 +10806,7 @@
 		(property
 			"Value"
 			"+3V3"
-			(at 195.58 251.46 0)
+			(at 180.34 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9953,7 +10817,7 @@
 		(property
 			"Footprint"
 			""
-			(at 195.58 256.54 0)
+			(at 180.34 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9965,7 +10829,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 195.58 256.54 0)
+			(at 180.34 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9977,7 +10841,7 @@
 		(property
 			"Description"
 			""
-			(at 195.58 256.54 0)
+			(at 180.34 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9988,13 +10852,13 @@
 		)
 		(pin
 			"1"
-			(uuid "a30a6262-8f4d-4783-959e-b1a5c2da541b")
+			(uuid "b687f543-6d3d-46c4-beeb-d98ad2fcec01")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR32")
 					(unit 1)
 				)
@@ -10003,17 +10867,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 281.94 214.63 0)
+		(at 180.34 201.93 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "6f65d947-9af1-403e-a2d7-cd8d40e14e5b")
+		(uuid "ad279e86-0124-4fcd-a22d-89e7581f71a4")
 		(property
 			"Reference"
 			"#PWR33"
-			(at 281.94 220.98 0)
+			(at 180.34 208.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10025,7 +10889,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 281.94 219.71 0)
+			(at 180.34 207.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10036,7 +10900,7 @@
 		(property
 			"Footprint"
 			""
-			(at 281.94 214.63 0)
+			(at 180.34 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10048,7 +10912,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 281.94 214.63 0)
+			(at 180.34 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10060,7 +10924,7 @@
 		(property
 			"Description"
 			""
-			(at 281.94 214.63 0)
+			(at 180.34 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10071,13 +10935,13 @@
 		)
 		(pin
 			"1"
-			(uuid "02b903d3-c36b-44e1-91d5-dde72b8f602c")
+			(uuid "34a82663-35d4-4f41-b0f1-eef5cf7a77d3")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR33")
 					(unit 1)
 				)
@@ -10085,18 +10949,18 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 370.84 214.63 0)
+		(lib_id "power:+3V3")
+		(at 240.03 189.23 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "866dae0d-ccf2-40e8-bb47-2c0491e82c7a")
+		(uuid "d4387049-51d2-4015-bd7d-c8ccbf714bca")
 		(property
 			"Reference"
 			"#PWR34"
-			(at 370.84 220.98 0)
+			(at 240.03 193.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10107,8 +10971,8 @@
 		)
 		(property
 			"Value"
-			"GND"
-			(at 370.84 219.71 0)
+			"+3V3"
+			(at 240.03 184.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10119,7 +10983,7 @@
 		(property
 			"Footprint"
 			""
-			(at 370.84 214.63 0)
+			(at 240.03 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10131,7 +10995,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 370.84 214.63 0)
+			(at 240.03 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10143,7 +11007,7 @@
 		(property
 			"Description"
 			""
-			(at 370.84 214.63 0)
+			(at 240.03 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10154,13 +11018,13 @@
 		)
 		(pin
 			"1"
-			(uuid "98e2fd31-e919-413f-a8c2-b8cf96bd476b")
+			(uuid "6e259857-f5e8-4ca3-b790-56f5842ea629")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR34")
 					(unit 1)
 				)
@@ -10169,17 +11033,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 252.73 250.19 0)
+		(at 240.03 201.93 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0b875a31-f433-4a08-af7e-e89dd245e6f8")
+		(uuid "e11f814d-0b48-42d0-b69b-23665667675b")
 		(property
 			"Reference"
 			"#PWR35"
-			(at 252.73 256.54 0)
+			(at 240.03 208.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10191,7 +11055,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 252.73 255.27 0)
+			(at 240.03 207.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10202,7 +11066,7 @@
 		(property
 			"Footprint"
 			""
-			(at 252.73 250.19 0)
+			(at 240.03 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10214,7 +11078,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 252.73 250.19 0)
+			(at 240.03 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10226,7 +11090,7 @@
 		(property
 			"Description"
 			""
-			(at 252.73 250.19 0)
+			(at 240.03 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10237,13 +11101,13 @@
 		)
 		(pin
 			"1"
-			(uuid "a74a5d0f-3ca6-4a51-a886-16af29167a9a")
+			(uuid "69a1ddec-7f8e-4ec9-89b2-f104282afb0c")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR35")
 					(unit 1)
 				)
@@ -10251,18 +11115,18 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 302.26 250.19 0)
+		(lib_id "power:+5V")
+		(at 105.41 226.06 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7aa8f68e-2047-4958-a8be-032004defb95")
+		(uuid "631b1b34-71f9-417e-a9ab-be34c5324211")
 		(property
 			"Reference"
 			"#PWR36"
-			(at 302.26 256.54 0)
+			(at 105.41 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10273,8 +11137,8 @@
 		)
 		(property
 			"Value"
-			"GND"
-			(at 302.26 255.27 0)
+			"+5V"
+			(at 105.41 220.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10285,7 +11149,7 @@
 		(property
 			"Footprint"
 			""
-			(at 302.26 250.19 0)
+			(at 105.41 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10297,7 +11161,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 302.26 250.19 0)
+			(at 105.41 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10309,7 +11173,7 @@
 		(property
 			"Description"
 			""
-			(at 302.26 250.19 0)
+			(at 105.41 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10320,13 +11184,13 @@
 		)
 		(pin
 			"1"
-			(uuid "e3893289-c2b4-4fc7-a15b-37938f1acdb9")
+			(uuid "c832c3c1-7bb2-471c-a22f-ec9112e2e792")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR36")
 					(unit 1)
 				)
@@ -10335,17 +11199,17 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 335.28 255.27 0)
+		(at 105.41 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "569086bd-7f05-453e-b973-5b8f5b3f0ad2")
+		(uuid "05deb945-d009-4dc3-927f-b4635c66a090")
 		(property
 			"Reference"
 			"#PWR37"
-			(at 335.28 261.62 0)
+			(at 105.41 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10357,7 +11221,7 @@
 		(property
 			"Value"
 			"GND"
-			(at 335.28 260.35 0)
+			(at 105.41 243.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10368,7 +11232,7 @@
 		(property
 			"Footprint"
 			""
-			(at 335.28 255.27 0)
+			(at 105.41 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10380,7 +11244,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 335.28 255.27 0)
+			(at 105.41 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10392,7 +11256,7 @@
 		(property
 			"Description"
 			""
-			(at 335.28 255.27 0)
+			(at 105.41 238.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10403,13 +11267,13 @@
 		)
 		(pin
 			"1"
-			(uuid "12c9c6e7-a689-487c-987f-b64302f7b96f")
+			(uuid "5b2e859f-ba60-4e8f-bca9-c74d57849f67")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR37")
 					(unit 1)
 				)
@@ -10417,18 +11281,18 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 355.6 255.27 0)
+		(lib_id "power:+3V3")
+		(at 270.51 226.06 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "01e0a70b-f0f5-467a-b26d-1a2a429ce9f7")
+		(uuid "5259bdde-555a-45b1-bb81-f482a01006fd")
 		(property
 			"Reference"
 			"#PWR38"
-			(at 355.6 261.62 0)
+			(at 270.51 229.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10439,8 +11303,8 @@
 		)
 		(property
 			"Value"
-			"GND"
-			(at 355.6 260.35 0)
+			"+3V3"
+			(at 270.51 220.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10451,7 +11315,7 @@
 		(property
 			"Footprint"
 			""
-			(at 355.6 255.27 0)
+			(at 270.51 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10463,7 +11327,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 355.6 255.27 0)
+			(at 270.51 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10475,7 +11339,7 @@
 		(property
 			"Description"
 			""
-			(at 355.6 255.27 0)
+			(at 270.51 226.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10486,13 +11350,13 @@
 		)
 		(pin
 			"1"
-			(uuid "4dd9bff6-b388-4501-b914-042dbd6b8763")
+			(uuid "dc42b368-c3fd-4a83-947b-18a32485090f")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR38")
 					(unit 1)
 				)
@@ -10500,18 +11364,18 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 374.65 255.27 0)
+		(lib_id "power:+3V3")
+		(at 115.57 267.97 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "55802c4c-3a67-47b9-acc6-d129780d1d9d")
+		(uuid "2274ca76-0392-4328-8e71-b54751a04b74")
 		(property
 			"Reference"
 			"#PWR39"
-			(at 374.65 261.62 0)
+			(at 115.57 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10522,8 +11386,8 @@
 		)
 		(property
 			"Value"
-			"GND"
-			(at 374.65 260.35 0)
+			"+3V3"
+			(at 115.57 262.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10534,7 +11398,7 @@
 		(property
 			"Footprint"
 			""
-			(at 374.65 255.27 0)
+			(at 115.57 267.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10546,7 +11410,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 374.65 255.27 0)
+			(at 115.57 267.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10558,7 +11422,7 @@
 		(property
 			"Description"
 			""
-			(at 374.65 255.27 0)
+			(at 115.57 267.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10569,13 +11433,13 @@
 		)
 		(pin
 			"1"
-			(uuid "787fc18b-ed1f-4016-9ec0-9d4bbc99e0f4")
+			(uuid "4cc234b4-7840-49c5-b986-933bb565581e")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR39")
 					(unit 1)
 				)
@@ -10583,18 +11447,18 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 394.97 255.27 0)
+		(lib_id "power:+3V3")
+		(at 160.02 267.97 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "83a635ff-fc1e-49e3-ae8e-a63dc074afed")
+		(uuid "9defd751-ae46-4f87-8950-b70674b417f5")
 		(property
 			"Reference"
 			"#PWR40"
-			(at 394.97 261.62 0)
+			(at 160.02 271.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10605,8 +11469,8 @@
 		)
 		(property
 			"Value"
-			"GND"
-			(at 394.97 260.35 0)
+			"+3V3"
+			(at 160.02 262.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10617,7 +11481,7 @@
 		(property
 			"Footprint"
 			""
-			(at 394.97 255.27 0)
+			(at 160.02 267.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10629,7 +11493,7 @@
 		(property
 			"Datasheet"
 			""
-			(at 394.97 255.27 0)
+			(at 160.02 267.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10641,7 +11505,7 @@
 		(property
 			"Description"
 			""
-			(at 394.97 255.27 0)
+			(at 160.02 267.97 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10652,126 +11516,956 @@
 		)
 		(pin
 			"1"
-			(uuid "e75fd348-258e-41f2-9957-cbbff0e08d3c")
+			(uuid "21570347-d0f2-475d-af86-4217161817df")
 		)
 		(instances
 			(project
 				"EbikeTerminal"
 				(path
-					"/56f6d336-275c-42a5-99c4-17f49965c954"
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
 					(reference "#PWR40")
 					(unit 1)
 				)
 			)
 		)
 	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 204.47 267.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e9afcbac-f931-4552-a30f-7571ba8536a3")
+		(property
+			"Reference"
+			"#PWR41"
+			(at 204.47 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Value"
+			"+3V3"
+			(at 204.47 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 204.47 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 204.47 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			""
+			(at 204.47 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "2e2cbae5-332e-4e50-8710-4a8779c717a8")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "#PWR41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 250.19 267.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "73eefdf3-4945-4939-9836-1dbc8c11c259")
+		(property
+			"Reference"
+			"#PWR42"
+			(at 250.19 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Value"
+			"+3V3"
+			(at 250.19 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 250.19 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 250.19 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			""
+			(at 250.19 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "9acc503b-52be-45e5-9e17-1a8e158da49e")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "#PWR42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 316.23 232.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f8e32cbb-8a86-461f-809a-2a8d7dd781c5")
+		(property
+			"Reference"
+			"#PWR43"
+			(at 316.23 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 316.23 237.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 316.23 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 316.23 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			""
+			(at 316.23 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "5113f69e-93cb-405e-8cca-fb188c3bee5b")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "#PWR43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 396.24 232.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "eeb68536-9774-4238-8c0b-c71a1b3d22ba")
+		(property
+			"Reference"
+			"#PWR44"
+			(at 396.24 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 396.24 237.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 396.24 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 396.24 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			""
+			(at 396.24 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "8e7dcba3-2946-48ca-bd9f-d86cd6776060")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "#PWR44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 297.18 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "79854214-046b-4b61-bbb4-89398c7efb45")
+		(property
+			"Reference"
+			"#PWR45"
+			(at 297.18 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 297.18 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 297.18 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 297.18 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			""
+			(at 297.18 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "bc03a48f-367d-418c-8b57-df5ccf079e2f")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "#PWR45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 347.98 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6346a0f5-e9d5-449d-9c03-9597b20b5324")
+		(property
+			"Reference"
+			"#PWR46"
+			(at 347.98 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 347.98 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 347.98 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 347.98 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			""
+			(at 347.98 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "61db4147-2239-4cd8-b93a-88d9e2f5fc85")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "#PWR46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 15.24 266.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ccd1a895-ccf3-46a1-9c8d-38a01f633504")
+		(property
+			"Reference"
+			"#PWR47"
+			(at 15.24 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 15.24 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 15.24 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 15.24 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			""
+			(at 15.24 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "7ea126f7-1165-4724-93d3-2584ed4cc937")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "#PWR47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 35.56 266.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f94eed29-d3df-4538-b2ee-36670f9b0145")
+		(property
+			"Reference"
+			"#PWR48"
+			(at 35.56 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 35.56 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 35.56 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 35.56 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			""
+			(at 35.56 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "27f3cbe8-cd02-4569-95c0-333937426d76")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "#PWR48")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 54.61 266.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dea04d79-d783-4b18-80bc-c36e3fc0f7e0")
+		(property
+			"Reference"
+			"#PWR49"
+			(at 54.61 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 54.61 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 54.61 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 54.61 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			""
+			(at 54.61 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "cccd65cb-3099-4934-a84d-97bc44a2eff5")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "#PWR49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 74.93 266.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "797f4dd4-d43f-41b0-8519-449b0f0b8d36")
+		(property
+			"Reference"
+			"#PWR50"
+			(at 74.93 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Value"
+			"GND"
+			(at 74.93 271.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property
+			"Footprint"
+			""
+			(at 74.93 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Datasheet"
+			""
+			(at 74.93 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(property
+			"Description"
+			""
+			(at 74.93 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin
+			"1"
+			(uuid "036a76d8-3e5a-4e4a-8846-a2540005a98d")
+		)
+		(instances
+			(project
+				"EbikeTerminal"
+				(path
+					"/3eed58be-7ef8-414c-89e1-407e72725555"
+					(reference "#PWR50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 74.93 77.47)
+		(uuid "42d699e5-9e6a-40fe-a0de-d1c64d6791d7")
+	)
+	(no_connect
+		(at 74.93 80.01)
+		(uuid "eddd4020-467e-477e-a24d-0b1ab9eec5f8")
+	)
 	(no_connect
 		(at 74.93 82.55)
-		(uuid "66ef7e5f-d92f-4ff6-869a-77cb27740135")
+		(uuid "2266577f-fd93-480e-aebf-1aacdebd2c26")
 	)
 	(no_connect
 		(at 74.93 85.09)
-		(uuid "9d0e0807-0b28-4b8a-acbe-65c6ec48909b")
+		(uuid "aa59595d-35b6-4728-b019-79b48fc76b04")
 	)
 	(no_connect
 		(at 74.93 87.63)
-		(uuid "6f12c5a3-57d3-4002-b446-44e796126dd0")
+		(uuid "080d8afe-d4cf-4dc8-ba43-5cae9d97fbad")
 	)
 	(no_connect
 		(at 74.93 90.17)
-		(uuid "80d3e3cd-6382-42bf-8b68-f5ce27cdcaa4")
+		(uuid "d1bdcd5c-2e9a-4624-a770-8b2d48c176c8")
 	)
 	(no_connect
-		(at 74.93 92.71)
-		(uuid "371733e2-0b55-4b00-8e13-459f51286cda")
+		(at 74.93 97.79)
+		(uuid "1d4b561c-50aa-467b-922a-e494af4b81c4")
 	)
 	(no_connect
-		(at 74.93 95.25)
-		(uuid "03f9c506-aa4f-4d6d-b146-bb215ab6934b")
+		(at 74.93 100.33)
+		(uuid "75323cff-855a-4503-bdbc-e2f86d1f8a54")
 	)
 	(no_connect
 		(at 74.93 102.87)
-		(uuid "8b06cb68-23c7-49e4-ac43-3702e82c76ac")
+		(uuid "a470b1d3-c9f4-4564-b0cc-33aa317c8455")
 	)
 	(no_connect
 		(at 74.93 105.41)
-		(uuid "7ba8e05e-bd31-49d1-8fce-89470ad6aac0")
+		(uuid "8af542bc-3b66-41e3-b8b5-2f2acd53794a")
 	)
 	(no_connect
 		(at 74.93 107.95)
-		(uuid "6dc1d279-2909-4e31-9398-100face2c23a")
+		(uuid "bf921136-2ab8-40cd-81e8-72f1b9a866fe")
 	)
 	(no_connect
 		(at 74.93 110.49)
-		(uuid "eecef97d-7ff4-4cf8-bbd8-b41efd63538f")
+		(uuid "1bcf2f47-fbb3-4e82-8793-c4ba139ab5bc")
 	)
 	(no_connect
-		(at 74.93 113.03)
-		(uuid "e4c17d61-119e-4854-b4cd-c60971f1174d")
+		(at 74.93 118.11)
+		(uuid "1fa69dce-4f2b-4fe6-8b1e-3017ab49ffc7")
 	)
 	(no_connect
-		(at 74.93 115.57)
-		(uuid "ccab0824-c472-4d12-9552-9f8a644f5ac7")
+		(at 74.93 120.65)
+		(uuid "4cb7228d-9eba-4367-8aa2-49c2b4ebd799")
 	)
 	(no_connect
-		(at 74.93 123.19)
-		(uuid "b7389611-6c80-4ca0-8f05-16430e06aee7")
+		(at 194.31 77.47)
+		(uuid "7ab171c9-c998-4bdd-92fb-5f9a9ce2cfc1")
 	)
 	(no_connect
-		(at 74.93 125.73)
-		(uuid "66ee54e4-9485-433a-94e8-c428af36627a")
+		(at 194.31 85.09)
+		(uuid "6464f5d7-ed12-4166-aa6b-ac9769d620a1")
 	)
 	(no_connect
-		(at 194.31 82.55)
-		(uuid "691c6273-6339-448b-82d7-a9b94bcd26e4")
+		(at 194.31 87.63)
+		(uuid "a1f67aa3-0346-4633-a3e6-bb23cfb1a5b0")
 	)
 	(no_connect
-		(at 194.31 90.17)
-		(uuid "6ba4f8e4-e1a4-4a61-b64b-b9f509cc51b9")
+		(at 194.31 95.25)
+		(uuid "7694a6de-59a7-4430-b561-791c0305a8a0")
 	)
 	(no_connect
-		(at 194.31 92.71)
-		(uuid "413cfede-d883-434c-9763-fb3fc35e4273")
+		(at 194.31 97.79)
+		(uuid "c976e153-e1da-4517-bf08-ac57b6430804")
 	)
 	(no_connect
 		(at 194.31 100.33)
-		(uuid "4958fed7-6cc0-49a8-9898-1a567c1f2fe5")
+		(uuid "bc403508-c88a-4cd6-8cdb-125deeb6a52d")
 	)
 	(no_connect
 		(at 194.31 102.87)
-		(uuid "bd644525-05c6-411d-805b-69b993755e3e")
+		(uuid "95ce92c5-4bcd-40cb-9c73-ef3134fad166")
 	)
 	(no_connect
 		(at 194.31 105.41)
-		(uuid "c48dd833-58b7-4b92-a165-a85980df3ade")
+		(uuid "482a9af6-2f95-4c23-a375-dfa1c9732c3b")
 	)
 	(no_connect
 		(at 194.31 107.95)
-		(uuid "773b845b-1e7a-49d4-9c60-c5c638560295")
+		(uuid "6990e608-c784-43be-a3b1-90d3d9ced8b8")
 	)
 	(no_connect
-		(at 194.31 110.49)
-		(uuid "c92592f0-c89b-4720-8434-faeeeaef141e")
+		(at 194.31 115.57)
+		(uuid "6cda633c-7ae8-497c-ab36-a812dd150b62")
 	)
 	(no_connect
-		(at 194.31 113.03)
-		(uuid "7fe11c0c-eec6-4623-9849-6920600ef97e")
+		(at 114.3 157.48)
+		(uuid "a6e237e5-4d0c-4dc9-839c-1b62d9567a4b")
 	)
 	(no_connect
-		(at 194.31 120.65)
-		(uuid "a745b46c-96c6-4cec-a4d3-b8949d006335")
+		(at 114.3 160.02)
+		(uuid "55f76579-c7ed-4a91-836e-747c6f9cf437")
 	)
 	(no_connect
-		(at 114.3 172.72)
-		(uuid "e78e6038-f96c-436d-90e1-5b1a081caf74")
-	)
-	(no_connect
-		(at 114.3 175.26)
-		(uuid "0a222a04-c784-4a3f-8047-efa292effd66")
-	)
-	(no_connect
-		(at 114.3 180.34)
-		(uuid "21288568-03bb-418d-9967-174c86d1778a")
+		(at 114.3 165.1)
+		(uuid "6367c6bf-5f72-4069-8c72-67305e472469")
 	)
 	(text
 		"电动自行车异常移动定位报警终端 —— 下位机底板原理图"
@@ -10784,7 +12478,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "c2fb9937-27ce-412c-9142-e22e9019cf29")
+		(uuid "2bfcf1d8-c6c4-42e2-a762-1f170cdf69b8")
 	)
 	(text
 		"J1 = STM32F103C8T6 核心板 A 排排母（焊盘 1→20 自上而下）\nVBAT PC13 PC14 PC15 PA0 PA1 PA2 PA3 PA4 PA5 PA6 PA7 PB0 PB1 PB10 PB11 NRST 3V3 GND GND"
@@ -10797,7 +12491,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "0c238cc2-75ab-40e2-b7bd-572378437f78")
+		(uuid "bab714b5-066c-4394-addf-a29334e7bc69")
 	)
 	(text
 		"J2 = STM32F103C8T6 核心板 B 排排母（焊盘 1→20 自上而下）\n3V3 GND 5V PB9 PB8 PB7 PB6 PB5 PB4 PB3 PA15 PA12 PA11 PA10 PA9 PA8 PB15 PB14 PB13 PB12"
@@ -10810,12 +12504,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "35c09f4d-f322-4aa4-b501-81b817e9e338")
+		(uuid "676f235d-7a44-49ab-a591-80cc3c3ee9ae")
 	)
 	(text
 		"J3 GNSS(ATGM336H-5N)\n1:VCC 2:GND 3:TX 4:RX"
 		(exclude_from_sim no)
-		(at 54.61 184.15 0)
+		(at 54.61 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10823,12 +12517,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "a380c83d-bf25-4d83-99df-b374e13fe174")
+		(uuid "ecd3bb0a-0762-4695-9327-3acae62cb225")
 	)
 	(text
 		"J4 IMU(GY-521)\n1:VCC 2:GND 3:SCL 4:SDA\n5:XDA 6:XCL 7:AD0 8:INT"
 		(exclude_from_sim no)
-		(at 115.57 184.15 0)
+		(at 115.57 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10836,12 +12530,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "37e44728-e963-4cf5-b22a-870715aad38e")
+		(uuid "f3f565cd-716e-4cab-9010-8d75a4dbe980")
 	)
 	(text
 		"J5 OLED(SSD1306)\n1:GND 2:VCC 3:SCL 4:SDA"
 		(exclude_from_sim no)
-		(at 175.26 184.15 0)
+		(at 175.26 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10849,12 +12543,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "66934448-6648-4d7e-b3f1-e71429c422ee")
+		(uuid "383683d3-1694-49aa-8293-868db8517028")
 	)
 	(text
 		"J6 调试串口(CH340)\n1:GND 2:TX 3:RX"
 		(exclude_from_sim no)
-		(at 234.95 184.15 0)
+		(at 234.95 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10862,12 +12556,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "a7218ded-4bee-4ec2-81cb-0038b9469fea")
+		(uuid "09346735-c048-4733-9372-47077e48cb39")
 	)
 	(text
 		"J7 有源蜂鸣器模块\n1:VCC 2:GND 3:SIG"
 		(exclude_from_sim no)
-		(at 294.64 184.15 0)
+		(at 294.64 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10875,12 +12569,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "99042e4c-c0a9-43b0-8c35-fe3c23a36da5")
+		(uuid "40351a33-3770-48dc-ba15-f49944057be4")
 	)
 	(text
 		"J8 外部 5V 输入(可选)\n1:+5V 2:GND"
 		(exclude_from_sim no)
-		(at 355.6 184.15 0)
+		(at 355.6 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10888,12 +12582,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5de3e56b-24de-4f67-b90c-d467cfff5868")
+		(uuid "808b162f-9240-496f-b158-aa17dbbab21b")
 	)
 	(text
-		"U1 AMS1117-3.3\n1:GND 2:VO 3:VI"
+		"C4~C7 模块 VCC 退耦 100nF"
 		(exclude_from_sim no)
-		(at 52.07 228.6 0)
+		(at 59.69 207.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10901,155 +12595,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5b0dd8ba-bfaa-4bfa-844d-272ede14a3c9")
-	)
-	(text
-		"C1 输入滤波"
-		(exclude_from_sim no)
-		(at 102.87 228.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-		(uuid "289bd530-31cf-4366-9447-b0b60efe4cc2")
-	)
-	(text
-		"C2 输出滤波"
-		(exclude_from_sim no)
-		(at 143.51 228.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-		(uuid "fe9b618e-b3e1-470c-8561-d27157dcf138")
-	)
-	(text
-		"C3 去耦"
-		(exclude_from_sim no)
-		(at 185.42 228.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-		(uuid "a629090f-08fd-4bc5-b5f7-eab11541162c")
-	)
-	(text
-		"R1 电源灯限流"
-		(exclude_from_sim no)
-		(at 219.71 228.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-		(uuid "d993d444-088f-407f-8e08-cb5b2cf7d3fc")
-	)
-	(text
-		"LED1 电源指示"
-		(exclude_from_sim no)
-		(at 267.97 228.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-		(uuid "cb2432dd-b9a9-420a-ab4a-65fe5a47189f")
-	)
-	(text
-		"R2 报警灯限流"
-		(exclude_from_sim no)
-		(at 309.88 228.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-		(uuid "a8c19f03-d639-46b5-8038-0598925d6798")
-	)
-	(text
-		"LED2 报警指示"
-		(exclude_from_sim no)
-		(at 358.14 228.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-		(uuid "8489437c-6356-45ae-a504-80870f7e956b")
-	)
-	(text
-		"R3 I2C1 SCL 上拉"
-		(exclude_from_sim no)
-		(at 49.53 261.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-		(uuid "80a04b13-df4f-4a9d-8301-e8edabda3254")
-	)
-	(text
-		"R4 I2C1 SDA 上拉"
-		(exclude_from_sim no)
-		(at 95.25 261.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-		(uuid "e256f31b-b3c7-402c-9e9b-400ffb784c8d")
-	)
-	(text
-		"R5 I2C2 SCL 上拉"
-		(exclude_from_sim no)
-		(at 139.7 261.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-		(uuid "688ea488-4a16-4c94-8777-309b83d9b7bc")
-	)
-	(text
-		"R6 I2C2 SDA 上拉"
-		(exclude_from_sim no)
-		(at 185.42 261.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-		(uuid "f51f1514-041d-488b-b67b-64d0bc10de8e")
+		(uuid "64545f6b-2671-4ce5-bb41-26d50e3afa80")
 	)
 	(text
 		"SW1 布防/撤防"
 		(exclude_from_sim no)
-		(at 232.41 261.62 0)
+		(at 283.21 207.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11057,12 +12608,12 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d22f8c46-906b-4346-943e-ba149003445c")
+		(uuid "3e7c38d7-0198-49e3-9ee9-e418be3758ca")
 	)
 	(text
 		"SW2 消音"
 		(exclude_from_sim no)
-		(at 288.29 261.62 0)
+		(at 332.74 207.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11070,12 +12621,129 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "7aaf43aa-f3c5-42fd-9875-18077bef4bb0")
+		(uuid "ec1a3ceb-5a5d-4df9-b430-726c6f34e29e")
+	)
+	(text
+		"U1 AMS1117-3.3\n1:GND 2:VO 3:VI"
+		(exclude_from_sim no)
+		(at 52.07 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "da80cb7d-01ce-4b74-9640-fede276bb11b")
+	)
+	(text
+		"C9 输入退耦"
+		(exclude_from_sim no)
+		(at 97.79 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "2115e719-2800-4ed4-8440-49fd6d33b304")
+	)
+	(text
+		"C1 输入滤波"
+		(exclude_from_sim no)
+		(at 143.51 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "adcf6cbc-5157-44f6-a2cc-3f7b2c12ae52")
+	)
+	(text
+		"C2 输出滤波"
+		(exclude_from_sim no)
+		(at 182.88 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "09dab67b-0ded-4728-8fb1-5e67f2c609c8")
+	)
+	(text
+		"C3 输出退耦"
+		(exclude_from_sim no)
+		(at 223.52 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "539cf125-85a2-416e-bf78-b417048f770c")
+	)
+	(text
+		"R1 电源灯限流"
+		(exclude_from_sim no)
+		(at 260.35 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "1da113cc-9aec-4b13-90df-ff73af971a11")
+	)
+	(text
+		"LED1 电源指示"
+		(exclude_from_sim no)
+		(at 303.53 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "378c00b2-7232-42cc-ace8-d64d3b9219a4")
+	)
+	(text
+		"R2 报警灯限流"
+		(exclude_from_sim no)
+		(at 340.36 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "76f7b787-92bf-4923-9730-2b084be7d7b1")
+	)
+	(text
+		"LED2 报警指示"
+		(exclude_from_sim no)
+		(at 383.54 243.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff056f3b-aaa0-4051-baa5-f9c0340fb04f")
 	)
 	(text
 		"H1~H4 M3 安装孔(接 GND)"
 		(exclude_from_sim no)
-		(at 330.2 261.62 0)
+		(at 15.24 274.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11083,7 +12751,59 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "fc22b764-5e83-4cca-834a-9989cef76f3c")
+		(uuid "c2804fbe-cf58-46bb-865c-73695f3dc213")
+	)
+	(text
+		"R3 I2C1 SCL 上拉"
+		(exclude_from_sim no)
+		(at 105.41 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "6aedfbf7-444c-442b-8862-8f063750ad12")
+	)
+	(text
+		"R4 I2C1 SDA 上拉"
+		(exclude_from_sim no)
+		(at 149.86 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "167369c4-1323-4eb5-95f8-4901f1782224")
+	)
+	(text
+		"R5 I2C2 SCL 上拉"
+		(exclude_from_sim no)
+		(at 195.58 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "a7c8bc28-e100-4428-bc45-21550df9f0d0")
+	)
+	(text
+		"R6 I2C2 SDA 上拉"
+		(exclude_from_sim no)
+		(at 240.03 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+		(uuid "b3025c8b-d32e-4355-b340-cbf7062fa699")
 	)
 	(sheet_instances
 		(path

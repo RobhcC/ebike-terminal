@@ -1,7 +1,12 @@
 Ref,Val,Package,PosX,PosY,Rot,Side
-"C1","10uF","CP_Radial_D5.0mm_P2.50mm",78.000000,-18.000000,0.000000,top
-"C2","10uF","CP_Radial_D5.0mm_P2.50mm",78.000000,-33.000000,0.000000,top
-"C3","100nF","C_Disc_D5.0mm_W2.5mm_P5.00mm",86.000000,-33.000000,0.000000,top
+"C1","10uF","CP_Radial_D5.0mm_P2.00mm",78.000000,-18.000000,0.000000,top
+"C2","10uF","CP_Radial_D5.0mm_P2.00mm",78.000000,-33.000000,0.000000,top
+"C3","100nF","C_Disc_D5.0mm_W2.5mm_P5.00mm",87.500000,-29.000000,0.000000,top
+"C4","100nF","C_Disc_D5.0mm_W2.5mm_P5.00mm",30.000000,-54.000000,0.000000,top
+"C5","100nF","C_Disc_D5.0mm_W2.5mm_P5.00mm",48.000000,-54.000000,0.000000,top
+"C6","100nF","C_Disc_D5.0mm_W2.5mm_P5.00mm",22.540000,-2.500000,0.000000,top
+"C7","100nF","C_Disc_D5.0mm_W2.5mm_P5.00mm",20.000000,-54.000000,0.000000,top
+"C9","100nF","C_Disc_D5.0mm_W2.5mm_P5.00mm",73.000000,-27.300000,-90.000000,top
 "J1","BluePill_A","PinSocket_1x20_P2.54mm_Vertical",66.260000,-16.000000,-90.000000,top
 "J2","BluePill_B","PinSocket_1x20_P2.54mm_Vertical",66.260000,-31.240000,-90.000000,top
 "J3","GNSS","PinSocket_1x04_P2.54mm_Vertical",30.000000,-50.000000,90.000000,top
