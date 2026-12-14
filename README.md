@@ -97,7 +97,7 @@
 
 `hardware/` 是配套的转接板设计：核心板与各模块通过排母插接，板上集成 3.3 V 稳压（AMS1117-3.3）、I²C 上拉电阻、按键与电源/报警指示灯。
 
-- KiCad 10 工程：`hardware/EbikeTerminal.kicad_pro`（原理图 `.kicad_sch`、PCB `.kicad_pcb`）
+- 嘉立创下单文件：`hardware/嘉立创下单文件.zip`（Gerber 9 层 + 钻孔 + 贴片坐标 + BOM，可直接上传）
 - 制造文件：`hardware/gerber/`（Gerber、钻孔、贴片坐标）与 `hardware/bom.csv`
 - 图纸：`hardware/EbikeTerminal-schematic.pdf`、`hardware/EbikeTerminal-pcb.pdf`
 
@@ -112,7 +112,7 @@ Firmware/
   tools/gen_font.ps1     OLED 中文字库生成脚本
   tools/test_firmware.py ARM 固件仿真回归测试
   EbikeTerminal.uvprojx  Keil 工程
-hardware/                转接板 KiCad 工程、Gerber、BOM 与图纸
+hardware/                转接板 Gerber、BOM、嘉立创下单 zip 与图纸
 ```
 
 ## 开发注意事项
