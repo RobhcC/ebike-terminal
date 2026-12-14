@@ -1,6 +1,7 @@
 ﻿#include "stm32f10x.h"
 #include "board.h"
 #include "gnss.h"
+#include <string.h>
 
 #define RX_BUF_SIZE          512
 #define LINE_MAX             96
@@ -14,7 +15,8 @@ static volatile uint16_t rx_head;
 static volatile uint16_t rx_tail;
 
 static gnss_info_t info;
-static uint8_t      gsa_seen;
+static uint32_t gsa_ms;
+static uint32_t last_utc = UINT32_MAX;
 
 static uint8_t hex_val(char c)
 {
@@ -64,7 +66,7 @@ static float str_to_float(const char *s)
             s++;
         }
     }
-    return v;
+    return *s == 0 ? v : 0.0f;
 }
 
 /* NMEA 校验和：$ 与 * 之间全部字符异或 */
@@ -76,7 +78,7 @@ static uint8_t checksum_ok(const char *line)
     while (*p != 0 && *p != '*') {
         sum ^= (uint8_t)*p++;
     }
-    if (*p != '*' || p[1] == 0 || p[2] == 0) {
+    if (*p != '*' || hex_val(p[1]) > 15 || hex_val(p[2]) > 15 || p[3] != 0) {
         return 0;
     }
     return (uint8_t)(sum == (uint8_t)((hex_val(p[1]) << 4) | hex_val(p[2])));
@@ -106,8 +108,33 @@ static uint8_t type_is(const char *s, char a, char b, char c)
     return (uint8_t)(s[0] == a && s[1] == b && s[2] == c && s[3] == 0);
 }
 
+/* 用 UTC 的 hhmmss.sss 标识定位历元，兼容小数位数不同的重复语句。 */
+static uint32_t parse_utc(const char *s)
+{
+    uint32_t hms = 0, scale = 100;
+    uint8_t i;
+    for (i = 0; i < 6; i++) {
+        if (*s < '0' || *s > '9') {
+            return UINT32_MAX;
+        }
+        hms = hms * 10 + (uint32_t)(*s++ - '0');
+    }
+    if (hms >= 240000 || hms % 100 >= 60 || hms / 100 % 100 >= 60) {
+        return UINT32_MAX;
+    }
+    hms *= 1000;
+    if (*s == '.') {
+        s++;
+        while (*s >= '0' && *s <= '9') {
+            hms += (uint32_t)(*s++ - '0') * scale;
+            scale /= 10;
+        }
+    }
+    return *s ? UINT32_MAX : hms;
+}
+
 /* ddmm.mmmm / dddmm.mmmm 换算为 1e-7 度 */
-static uint8_t parse_coord(const char *val, const char *hemi, int32_t *out_e7)
+static uint8_t parse_coord(const char *val, const char *hemi, uint8_t lon, int32_t *out_e7)
 {
     uint32_t ip = 0, fp = 0;
     uint32_t deg, min_e5;
@@ -115,7 +142,8 @@ static uint8_t parse_coord(const char *val, const char *hemi, int32_t *out_e7)
     int32_t e7;
     const char *p = val;
 
-    if (val == 0 || *val == 0) {
+    if (!*hemi || hemi[1] || (lon ? (*hemi != 'E' && *hemi != 'W')
+                                  : (*hemi != 'N' && *hemi != 'S'))) {
         return 0;
     }
     while (*p >= '0' && *p <= '9') {
@@ -123,16 +151,21 @@ static uint8_t parse_coord(const char *val, const char *hemi, int32_t *out_e7)
         nd++;
         p++;
     }
-    if (nd < 3) {
+    if (nd != (lon ? 5 : 4)) {
         return 0;
     }
     if (*p == '.') {
         p++;
-        while (*p >= '0' && *p <= '9' && nf < 5) {
-            fp = fp * 10 + (uint32_t)(*p - '0');
-            nf++;
+        while (*p >= '0' && *p <= '9') {
+            if (nf < 5) {
+                fp = fp * 10 + (uint32_t)(*p - '0');
+                nf++;
+            }
             p++;
         }
+    }
+    if (*p != 0) {
+        return 0;
     }
     while (nf < 5) {
         fp *= 10;
@@ -141,15 +174,48 @@ static uint8_t parse_coord(const char *val, const char *hemi, int32_t *out_e7)
 
     deg = ip / 100;
     min_e5 = (ip % 100) * 100000UL + fp;
-    if (min_e5 >= 6000000UL) {
+    if (min_e5 >= 6000000UL || deg > (lon ? 180U : 90U) ||
+        (deg == (lon ? 180U : 90U) && min_e5 != 0)) {
         return 0;
     }
     e7 = (int32_t)(deg * 10000000UL + (min_e5 * 100UL) / 60UL);
-    if (hemi != 0 && (*hemi == 'S' || *hemi == 'W')) {
+    if (*hemi == 'S' || *hemi == 'W') {
         e7 = -e7;
     }
     *out_e7 = e7;
     return 1;
+}
+
+static void parse_gga(char *f[], uint8_t n)
+{
+    int32_t lat, lon;
+    uint32_t utc;
+    float hdop;
+
+    info.fix = 0;
+    if (n < 9) {
+        return;
+    }
+    info.sats = (uint8_t)str_to_u32(f[7]);
+    utc = parse_utc(f[1]);
+    if (utc == UINT32_MAX || f[6][0] < '1' || f[6][0] > '5' || f[6][1] ||
+        !parse_coord(f[2], f[3], 0, &lat) || !parse_coord(f[4], f[5], 1, &lon)) {
+        return;
+    }
+    hdop = str_to_float(f[8]);
+    if (hdop <= 0.0f) {
+        return;
+    }
+
+    info.fix = (uint8_t)(f[6][0] - '0');
+    info.hdop = hdop;
+    info.lat_e7 = lat;
+    info.lon_e7 = lon;
+    if (utc != last_utc) {
+        last_utc = utc;
+        info.fix_ms = info.rx_ms;
+        info.fix_seq++;
+    }
 }
 
 static void gnss_parse(char *line)
@@ -162,42 +228,27 @@ static void gnss_parse(char *line)
         return;
     }
     n = split_fields(line, f, FIELD_MAX);
-    if (n < 1) {
-        return;
-    }
-    /* 语句标识至少 6 个字符，如 $GNGGA */
-    if (f[0][3] == 0 || f[0][4] == 0 || f[0][5] == 0) {
+    if (strlen(f[0]) != 6) {
         return;
     }
     type = f[0] + 3;
     info.rx_ms = millis();
 
-    if (type_is(type, 'G', 'G', 'A') && n >= 9) {
-        info.fix = (uint8_t)str_to_u32(f[6]);
-        info.sats = (uint8_t)str_to_u32(f[7]);
-        info.hdop = str_to_float(f[8]);
-        if (info.fix >= 1) {
-            int32_t lat, lon;
-            if (parse_coord(f[2], f[3], &lat) && parse_coord(f[4], f[5], &lon)) {
-                info.lat_e7 = lat;
-                info.lon_e7 = lon;
-                info.fix_ms = millis();
-            }
-        }
+    if (type_is(type, 'G', 'G', 'A')) {
+        parse_gga(f, n);
     } else if (type_is(type, 'R', 'M', 'C') && n >= 9) {
+        /* 坐标、质量和 HDOP 必须来自同一条 GGA，RMC 只补充运动信息。 */
         if (f[2][0] == 'A') {
-            int32_t lat, lon;
-            if (parse_coord(f[3], f[4], &lat) && parse_coord(f[5], f[6], &lon)) {
-                info.lat_e7 = lat;
-                info.lon_e7 = lon;
-                info.fix_ms = millis();
-            }
             info.speed_mps = str_to_float(f[7]) * 0.514444f;
             info.course_deg = str_to_float(f[8]);
+        } else {
+            info.speed_mps = 0.0f;
+            info.course_deg = 0.0f;
         }
-    } else if (type_is(type, 'G', 'S', 'A') && n >= 3) {
-        info.fix3d = (uint8_t)str_to_u32(f[2]);
-        gsa_seen = 1;
+    } else if (type_is(type, 'G', 'S', 'A')) {
+        info.fix3d = (n >= 3 && f[2][0] >= '1' && f[2][0] <= '3' && !f[2][1])
+                     ? (uint8_t)(f[2][0] - '0') : 0;
+        gsa_ms = info.rx_ms;
     }
 }
 
@@ -290,19 +341,15 @@ const gnss_info_t *GNSS_Info(void)
 
 uint8_t GNSS_IsValid(void)
 {
-    if (info.fix < 1) {
-        return 0;
+    uint32_t now = millis();
+
+    if (now - info.fix_ms >= GNSS_FIX_TIMEOUT_MS) {
+        info.fix = 0;
     }
-    if (gsa_seen && info.fix3d < 3) {
-        return 0;
+    if (now - gsa_ms >= GNSS_FIX_TIMEOUT_MS) {
+        info.fix3d = 0;
     }
-    if (info.hdop > GNSS_HDOP_MAX) {
-        return 0;
-    }
-    if ((millis() - info.fix_ms) > GNSS_FIX_TIMEOUT_MS) {
-        return 0;
-    }
-    return 1;
+    return (uint8_t)(info.fix && info.fix3d == 3 && info.hdop <= GNSS_HDOP_MAX);
 }
 
 void GNSS_FormatCoord(int32_t e7, uint8_t isLon, char *buf)
@@ -311,7 +358,7 @@ void GNSS_FormatCoord(int32_t e7, uint8_t isLon, char *buf)
     char *p = buf;
     uint8_t i;
 
-    v = (e7 < 0) ? (uint32_t)(~e7 + 1) : (uint32_t)e7;
+    v = (e7 < 0) ? 0U - (uint32_t)e7 : (uint32_t)e7;
     deg = v / 10000000UL;
     frac = v % 10000000UL;
 
@@ -321,7 +368,7 @@ void GNSS_FormatCoord(int32_t e7, uint8_t isLon, char *buf)
     if (deg >= 100) {
         *p++ = (char)('0' + deg / 100);
     }
-    if (deg >= 10) {
+    if (deg >= 10 || isLon) {
         *p++ = (char)('0' + (deg / 10) % 10);
     }
     *p++ = (char)('0' + deg % 10);

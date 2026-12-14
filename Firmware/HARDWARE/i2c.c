@@ -7,26 +7,64 @@ static uint8_t i2c_wait_free(I2C_TypeDef *I2Cx)
 {
     uint32_t t = I2C_TIMEOUT;
 
-    while (I2Cx->SR2 & I2C_SR2_BUSY) {
+    while ((I2Cx->SR2 & I2C_SR2_BUSY) || (I2Cx->CR1 & I2C_CR1_STOP)) {
         if (--t == 0) {
             return 1;
         }
+    }
+    /* 上次 STOP 若超时，待总线恢复后再重置接收模式。 */
+    if ((I2Cx->CR1 & (I2C_CR1_POS | I2C_CR1_ACK)) != I2C_CR1_ACK) {
+        I2Cx->CR1 = (uint16_t)((I2Cx->CR1 & ~I2C_CR1_POS) | I2C_CR1_ACK);
     }
     return 0;
 }
 
-static uint8_t i2c_wait_event(I2C_TypeDef *I2Cx, uint32_t event)
+/* 只轮询 SR1，接收时不能让 I2C_CheckEvent 提前读 SR2 清掉 ADDR。 */
+#define I2C_ERRORS (I2C_SR1_AF | I2C_SR1_BERR | I2C_SR1_ARLO | I2C_SR1_OVR)
+
+static uint8_t i2c_wait(I2C_TypeDef *bus, uint16_t flag)
+{
+    uint32_t t = I2C_TIMEOUT;
+    do {
+        uint16_t sr = bus->SR1;
+        if (sr & I2C_ERRORS) {
+            break;
+        }
+        if (sr & flag) {
+            return 0;
+        }
+    } while (--t);
+    return 1;
+}
+
+static uint8_t i2c_finish(I2C_TypeDef *bus, uint8_t failed)
 {
     uint32_t t = I2C_TIMEOUT;
 
-    while (!I2C_CheckEvent(I2Cx, event)) {
+    if (failed) {
+        if (bus->SR2 & I2C_SR2_MSL) {
+            bus->CR1 |= I2C_CR1_STOP;
+        }
+        bus->SR1 = (uint16_t)~I2C_ERRORS;
+    }
+    while (bus->CR1 & I2C_CR1_STOP) {
         if (--t == 0) {
-            I2C_GenerateSTOP(I2Cx, ENABLE);
-            I2C_AcknowledgeConfig(I2Cx, ENABLE);
             return 1;
         }
     }
-    return 0;
+    bus->CR1 = (uint16_t)((bus->CR1 & ~I2C_CR1_POS) | I2C_CR1_ACK);
+    return failed;
+}
+
+/* board.h 保存的是 7 位地址，标准库只负责改写最低的读写位。 */
+static uint8_t i2c_address(I2C_TypeDef *bus, uint8_t addr, uint8_t direction)
+{
+    I2C_GenerateSTART(bus, ENABLE);
+    if (i2c_wait(bus, I2C_SR1_SB)) {
+        return 1;
+    }
+    I2C_Send7bitAddress(bus, (uint8_t)(addr << 1), direction);
+    return i2c_wait(bus, I2C_SR1_ADDR);
 }
 
 void I2C_BusInit(I2C_TypeDef *I2Cx, uint32_t speed)
@@ -49,76 +87,92 @@ void I2C_BusInit(I2C_TypeDef *I2Cx, uint32_t speed)
     I2C_Cmd(I2Cx, ENABLE);
 }
 
-uint8_t I2C_WriteBytes(I2C_TypeDef *I2Cx, uint8_t addr, const uint8_t *buf, uint16_t len)
+static uint8_t i2c_transmit(I2C_TypeDef *bus, uint8_t addr, const uint8_t *buf, uint16_t len)
 {
-    uint16_t i;
-
-    if (i2c_wait_free(I2Cx)) {
+    if (i2c_address(bus, addr, I2C_Direction_Transmitter)) {
         return 1;
     }
-    I2C_GenerateSTART(I2Cx, ENABLE);
-    if (i2c_wait_event(I2Cx, I2C_EVENT_MASTER_MODE_SELECT)) {
-        return 1;
-    }
-    I2C_Send7bitAddress(I2Cx, addr, I2C_Direction_Transmitter);
-    if (i2c_wait_event(I2Cx, I2C_EVENT_MASTER_TRANSMITTER_MODE_SELECTED)) {
-        return 1;
-    }
-    for (i = 0; i < len; i++) {
-        I2C_SendData(I2Cx, buf[i]);
-        if (i2c_wait_event(I2Cx, I2C_EVENT_MASTER_BYTE_TRANSMITTED)) {
+    (void)bus->SR2;    /* SR1 已在 i2c_wait 中读取，清 ADDR */
+    while (len--) {
+        if (i2c_wait(bus, I2C_SR1_TXE)) {
             return 1;
         }
+        I2C_SendData(bus, *buf++);
     }
-    I2C_GenerateSTOP(I2Cx, ENABLE);
+    return i2c_wait(bus, I2C_SR1_BTF);
+}
+
+uint8_t I2C_WriteBytes(I2C_TypeDef *bus, uint8_t addr, const uint8_t *buf, uint16_t len)
+{
+    if (!len || i2c_wait_free(bus)) {
+        return 1;
+    }
+    if (i2c_transmit(bus, addr, buf, len)) {
+        return i2c_finish(bus, 1);
+    }
+    bus->CR1 |= I2C_CR1_STOP;
+    return i2c_finish(bus, 0);
+}
+
+/* STM32F1 AN2824：1、2 和多字节的应答与停止时序不同。
+ * 只在紧邻的寄存器操作间屏蔽中断，所有轮询均在临界区外。 */
+static uint8_t i2c_receive(I2C_TypeDef *bus, uint8_t *buf, uint16_t len)
+{
+    uint32_t mask = __get_PRIMASK();
+
+    if (len == 1) {
+        bus->CR1 &= (uint16_t)~I2C_CR1_ACK;
+        __disable_irq();
+        (void)bus->SR2;
+        bus->CR1 |= I2C_CR1_STOP;
+        __set_PRIMASK(mask);
+    } else if (len == 2) {
+        bus->CR1 |= I2C_CR1_POS;
+        __disable_irq();
+        (void)bus->SR2;
+        bus->CR1 &= (uint16_t)~I2C_CR1_ACK;
+        __set_PRIMASK(mask);
+        if (i2c_wait(bus, I2C_SR1_BTF)) {
+            return 1;
+        }
+        __disable_irq();
+        bus->CR1 |= I2C_CR1_STOP;
+        *buf++ = (uint8_t)bus->DR;
+        __set_PRIMASK(mask);
+    } else {
+        (void)bus->SR2;
+        while (len > 3) {
+            if (i2c_wait(bus, I2C_SR1_RXNE)) {
+                return 1;
+            }
+            *buf++ = (uint8_t)bus->DR;
+            len--;
+        }
+        if (i2c_wait(bus, I2C_SR1_BTF)) {
+            return 1;
+        }
+        bus->CR1 &= (uint16_t)~I2C_CR1_ACK;
+        __disable_irq();
+        *buf++ = (uint8_t)bus->DR;
+        bus->CR1 |= I2C_CR1_STOP;
+        *buf++ = (uint8_t)bus->DR;
+        __set_PRIMASK(mask);
+    }
+    if (i2c_wait(bus, I2C_SR1_RXNE)) {
+        return 1;
+    }
+    *buf = (uint8_t)bus->DR;
     return 0;
 }
 
-uint8_t I2C_ReadBytes(I2C_TypeDef *I2Cx, uint8_t addr, uint8_t reg, uint8_t *buf, uint16_t len)
+uint8_t I2C_ReadBytes(I2C_TypeDef *bus, uint8_t addr, uint8_t reg, uint8_t *buf, uint16_t len)
 {
-    uint16_t i;
-
-    if (len == 0) {
+    if (!len || i2c_wait_free(bus)) {
         return 1;
     }
-    if (i2c_wait_free(I2Cx)) {
-        return 1;
+    if (i2c_transmit(bus, addr, &reg, 1) ||
+        i2c_address(bus, addr, I2C_Direction_Receiver)) {
+        return i2c_finish(bus, 1);
     }
-
-    /* 先写寄存器地址 */
-    I2C_GenerateSTART(I2Cx, ENABLE);
-    if (i2c_wait_event(I2Cx, I2C_EVENT_MASTER_MODE_SELECT)) {
-        return 1;
-    }
-    I2C_Send7bitAddress(I2Cx, addr, I2C_Direction_Transmitter);
-    if (i2c_wait_event(I2Cx, I2C_EVENT_MASTER_TRANSMITTER_MODE_SELECTED)) {
-        return 1;
-    }
-    I2C_SendData(I2Cx, reg);
-    if (i2c_wait_event(I2Cx, I2C_EVENT_MASTER_BYTE_TRANSMITTED)) {
-        return 1;
-    }
-
-    /* 重复起始后读数据 */
-    I2C_GenerateSTART(I2Cx, ENABLE);
-    if (i2c_wait_event(I2Cx, I2C_EVENT_MASTER_MODE_SELECT)) {
-        return 1;
-    }
-    I2C_Send7bitAddress(I2Cx, addr, I2C_Direction_Receiver);
-    if (i2c_wait_event(I2Cx, I2C_EVENT_MASTER_RECEIVER_MODE_SELECTED)) {
-        return 1;
-    }
-    for (i = 0; i < len; i++) {
-        if (i == len - 1) {
-            I2C_AcknowledgeConfig(I2Cx, DISABLE);   /* 最后一字节不应答 */
-            I2C_GenerateSTOP(I2Cx, ENABLE);
-        }
-        if (i2c_wait_event(I2Cx, I2C_EVENT_MASTER_BYTE_RECEIVED)) {
-            I2C_AcknowledgeConfig(I2Cx, ENABLE);
-            return 1;
-        }
-        buf[i] = I2C_ReceiveData(I2Cx);
-    }
-    I2C_AcknowledgeConfig(I2Cx, ENABLE);
-    return 0;
+    return i2c_finish(bus, i2c_receive(bus, buf, len));
 }

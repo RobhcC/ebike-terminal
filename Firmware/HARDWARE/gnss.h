@@ -12,6 +12,7 @@ typedef struct {
     float    hdop;
     float    speed_mps;
     float    course_deg;
+    uint32_t fix_seq;      /* 同一 UTC 的定位只计一次 */
     uint32_t fix_ms;       /* 最近一次有效经纬度的时间 */
     uint32_t rx_ms;        /* 最近一次收到语句的时间 */
 } gnss_info_t;

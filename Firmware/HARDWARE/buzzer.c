@@ -8,6 +8,7 @@
 static uint16_t beep_ms;
 static uint16_t alarm_cnt;
 static uint8_t  alarm_on;
+static uint8_t  muted;
 
 void Buzzer_Init(void)
 {
@@ -32,6 +33,16 @@ void Buzzer_AlarmSet(uint8_t on)
 {
     alarm_on = on;
     alarm_cnt = 0;
+    muted = 0;
+    beep_ms = 0;
+    GPIO_WriteBit(BUZ_GPIO_PORT, BUZ_PIN, on ? Bit_SET : Bit_RESET);
+    GPIO_WriteBit(BUZ_GPIO_PORT, ALARM_LED_PIN, on ? Bit_SET : Bit_RESET);
+}
+
+void Buzzer_Silence(void)
+{
+    muted = 1;
+    GPIO_WriteBit(BUZ_GPIO_PORT, BUZ_PIN, Bit_RESET);
 }
 
 void Buzzer_Tick(void)
@@ -53,6 +64,6 @@ void Buzzer_Tick(void)
         out = (alarm_cnt < ALARM_ON_MS) ? 1 : 0;
     }
 
-    GPIO_WriteBit(BUZ_GPIO_PORT, BUZ_PIN, out ? Bit_SET : Bit_RESET);
+    GPIO_WriteBit(BUZ_GPIO_PORT, BUZ_PIN, (out && !muted) ? Bit_SET : Bit_RESET);
     GPIO_WriteBit(BUZ_GPIO_PORT, ALARM_LED_PIN, out ? Bit_SET : Bit_RESET);
 }

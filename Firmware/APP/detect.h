@@ -28,9 +28,13 @@ void     Detect_Init(void);
 void     Detect_ResetBaseline(void);      /* 重新采集基线 */
 uint8_t  Detect_BaselineReady(void);
 void     Detect_FeedSample(const float acc_mg[3], const float gyro_dps[3], uint32_t now_ms);
+void     Detect_SampleLost(void);         /* 中断连续判定，保留已完成的基线 */
+uint8_t  Detect_IsMoving(void);           /* 当前连续扰动已达到疑似门限 */
 uint8_t  Detect_TakeEvents(void);         /* 取走并清除事件标志 */
 uint8_t  Detect_IsStill(void);            /* 最近一次采样是否静止 */
+uint32_t Detect_StillMs(void);            /* 连续静止的时长 */
 uint32_t Detect_BurstMs(void);            /* 最近一次扰动的持续时间 */
+float    Detect_TouchPeak(void);          /* 最近一次短时碰触的加速度峰值 */
 float    Detect_Da(void);
 float    Detect_Dw(void);
 float    Detect_Var(void);

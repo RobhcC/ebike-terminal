@@ -53,9 +53,9 @@
 
 1. **布防**：静置 3 s 采集 IMU 基线（期间方差超限会重新采集），同时用 10 次有效定位求均值建立停车参考点。
 2. **疑似移动**：相对基线的加速度变化 > 40 mg 或角速度变化 > 15 °/s 且持续 ≥ 0.5 s；峰值 > 150 mg 且持续 < 0.3 s 记为短时碰触。
-3. **位移确认**：进入疑似状态后开启 60 s 观察时段，每 2 s 取一次有效定位；相对参考点的水平位移超过门限（初值 8 m）则计数，连续 3 次触发报警。
-4. **定位无效**：无定位、HDOP 超限或 5 s 内没有新定位时，状态停留在疑似，OLED 显示"定位无效"与"IMU 检出的疑似移动"，不触发位移报警。
-5. **报警恢复**：静止 ≥ 30 s 且位移稳定后重新建立参考点，回到布防状态。
+3. **位移确认**：进入疑似状态后开启 60 s 观察时段，每 2 s 检查一次新定位。同一 UTC 的 GGA 只计一次。相对参考点的水平位移连续 3 次超过门限（初值 8 m）触发报警。窗口结束时若仍持续移动，清零计数并开启下一窗口。
+4. **定位无效**：GGA 和 GSA 都需在最近 5 s 内更新，且须有有效坐标、三维定位和 0 < HDOP ≤ 2.0。RMC 只更新速度、航向。定位无效期间暂停位移计数，疑似状态下 OLED 显示定位无效和 IMU 提示。尚未建立停车参考点时只做 IMU 检测。
+5. **报警恢复**：报警后连续静止 ≥ 30 s 且位移稳定，重新建立参考点并回到布防状态。IMU 读取失败会打断静止计时，屏幕显示 `IMU FAIL`。IMU 和 OLED 通信失败后各自每秒重试初始化。
 
 报警时延 = 蜂鸣器开始鸣叫的时刻 − IMU 首次检出疑似移动的时刻。
 
@@ -64,11 +64,11 @@
 - 工具链：Keil MDK 5（ARM Compiler 5）；STM32F10x 标准外设库 V3.5.0 与 CMSIS 已随工程放在 `Firmware/LIB`
 - 打开 `Firmware/EbikeTerminal.uvprojx`，编译后生成 `Firmware/OUTPUT/EbikeTerminal.hex`
 - 烧录：SWD（PA13 / PA14）或串口 ISP，调试器在 Options for Target → Debug 中选择
-- 资源占用：Code ≈ 15.7 KB，RO-data ≈ 2.5 KB，RAM ≈ 3.7 KB
+- 资源占用：ARMCC 5.06 update 5 全量编译，Flash 约 18.86 KiB，RAM 约 3.65 KiB
 
 ## 使用
 
-- **KEY1**：撤防 ↔ 布防；**KEY2**：报警消音
+- **KEY1**：撤防 ↔ 布防；**KEY2**：报警消音，保留报警灯闪烁和屏幕提示
 - **OLED 五行**：状态与卫星数 / 定位状态与 HDOP / 经纬度或提示 / 位移、门限与计数 / IMU 实时量
 - **调试串口事件**：`BOOT`、`ARM`、`DISARM`、`BASE_OK`、`REF_OK`、`SUSPECT`、`TOUCH`、`LOC`、`GNSS_INVALID`、`ALARM`、`SILENCE`、`RECOVER`
 
@@ -110,6 +110,7 @@ Firmware/
   HARDWARE/              gnss / imu / oled / key / buzzer / debug / i2c 驱动
   LIB/                   STM32F10x 标准外设库与 CMSIS
   tools/gen_font.ps1     OLED 中文字库生成脚本
+  tools/test_firmware.py ARM 固件仿真回归测试
   EbikeTerminal.uvprojx  Keil 工程
 hardware/                转接板 KiCad 工程、Gerber、BOM 与图纸
 ```
@@ -119,6 +120,18 @@ hardware/                转接板 KiCad 工程、Gerber、BOM 与图纸
 - 源文件必须保存为**带 BOM 的 UTF-8**：ARMCC 只有在文件带 BOM 时才按 UTF-8 解析中文，否则会报 `invalid multibyte character sequence` 或 `missing closing quote`。
 - 修改界面中文后需重新运行 `Firmware/tools/gen_font.ps1` 生成字库，脚本会扫描源码中的字符串自动收集字形。
 - I²C 默认 400 kHz；使用面包板或较长杜邦线调试时，可在 `board.h` 中改为 100000。
+
+## 固件回归测试
+
+先在 Keil 中全量编译 `EbikeTerminal` 目标，再从仓库根目录运行以下 PowerShell 命令。测试读取 `Firmware/OUTPUT/EbikeTerminal.axf` 的指令和符号，每次修改 C 代码后都需重新编译。
+
+```powershell
+python -m pip install --target Firmware/OUTPUT/testlibs unicorn==2.1.4 pyelftools==0.33
+$env:PYTHONPATH = 'Firmware/OUTPUT/testlibs'
+python Firmware/tools/test_firmware.py -v
+```
+
+测试模拟外设输入，覆盖定位有效性、IMU 采样、报警和恢复、I²C 寄存器操作、OLED 字形与掉线重试。实板联调时还需检查两路 I²C 的应答与时序、GNSS 模块是否输出 GSA、按键消音和实际推行时的报警距离。
 
 ## 后续扩展
 

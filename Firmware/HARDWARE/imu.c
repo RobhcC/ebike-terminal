@@ -16,6 +16,8 @@
 #define GYRO_LSB_PER_DPS  131.0f     /* ±250 °/s */
 
 static volatile uint8_t tick_pending;
+static uint8_t configured;
+static uint32_t last_attempt_ms;
 
 static uint8_t imu_write_reg(uint8_t reg, uint8_t val)
 {
@@ -58,10 +60,33 @@ static void imu_timer_init(void)
     TIM_Cmd(TIM3, ENABLE);
 }
 
+static uint8_t imu_configure(void)
+{
+    uint8_t who;
+
+    last_attempt_ms = millis();
+    if (imu_read_reg(REG_WHO_AM_I, &who) != 0) {
+        return 1;
+    }
+    if (who != 0x68) {
+        return 2;
+    }
+
+    if (imu_write_reg(REG_PWR_MGMT_1, 0x01) ||   /* 唤醒，时钟源取陀螺 X 轴 */
+        imu_write_reg(REG_SMPLRT_DIV, 0x09) ||   /* 内部采样率 100 Hz */
+        imu_write_reg(REG_CONFIG, 0x03) ||       /* DLPF 44 Hz */
+        imu_write_reg(REG_GYRO_CONFIG, 0x00) ||  /* ±250 °/s */
+        imu_write_reg(REG_ACCEL_CONFIG, 0x00)) { /* ±2 g */
+        return 3;
+    }
+    configured = 1;
+    return 0;
+}
+
 uint8_t IMU_Init(void)
 {
     GPIO_InitTypeDef g;
-    uint8_t who = 0;
+    configured = 0;
 
     RCC_APB2PeriphClockCmd(IMU_GPIO_CLK, ENABLE);
     g.GPIO_Pin = IMU_SCL_PIN | IMU_SDA_PIN;
@@ -72,19 +97,7 @@ uint8_t IMU_Init(void)
 
     imu_timer_init();
 
-    if (imu_read_reg(REG_WHO_AM_I, &who) != 0) {
-        return 1;
-    }
-    if (who != 0x68) {
-        return 2;
-    }
-
-    imu_write_reg(REG_PWR_MGMT_1, 0x01);    /* 唤醒，时钟源取陀螺 X 轴 */
-    imu_write_reg(REG_SMPLRT_DIV, 0x09);    /* 内部采样率 100 Hz */
-    imu_write_reg(REG_CONFIG, 0x03);        /* DLPF 44 Hz */
-    imu_write_reg(REG_GYRO_CONFIG, 0x00);   /* ±250 °/s */
-    imu_write_reg(REG_ACCEL_CONFIG, 0x00);  /* ±2 g */
-    return 0;
+    return imu_configure();
 }
 
 uint8_t IMU_Read(int16_t acc[3], int16_t gyro[3])
@@ -92,7 +105,15 @@ uint8_t IMU_Read(int16_t acc[3], int16_t gyro[3])
     uint8_t b[14];
     uint8_t i;
 
+    if (!configured) {
+        if (millis() - last_attempt_ms >= 1000UL) {
+            imu_configure();
+        }
+        return 1;   /* 重新唤醒后等下一拍再读 */
+    }
     if (I2C_ReadBytes(IMU_I2C, IMU_I2C_ADDR, REG_ACCEL_XOUT_H, b, 14) != 0) {
+        configured = 0;
+        last_attempt_ms = millis();
         return 1;
     }
     for (i = 0; i < 3; i++) {
@@ -124,9 +145,12 @@ void IMU_TimerIRQ(void)
 
 uint8_t IMU_TakeTick(void)
 {
-    if (tick_pending) {
-        tick_pending = 0;
-        return 1;
-    }
-    return 0;
+    uint32_t mask = __get_PRIMASK();
+    uint8_t pending;
+
+    __disable_irq();
+    pending = tick_pending;
+    tick_pending = 0;
+    __set_PRIMASK(mask);
+    return pending;
 }

@@ -33,6 +33,7 @@ static uint32_t sus_ms;
 static uint32_t calm_ms;
 static uint32_t burst_ms;
 static float    burst_peak;
+static float    touch_peak;
 static uint8_t  sus_fired;
 static uint8_t  calm_fired;
 
@@ -46,10 +47,6 @@ static int32_t  ref_lon_e7;
 
 void Detect_Init(void)
 {
-    var_idx = 0;
-    var_n = 0;
-    var_val = 0.0f;
-    last_ms = 0;
     Detect_ResetBaseline();
     Detect_RefReset();
 }
@@ -58,6 +55,9 @@ void Detect_ResetBaseline(void)
 {
     uint8_t i;
 
+    var_idx = 0;
+    var_n = 0;
+    var_val = 0.0f;
     base_state = 1;
     base_n = 0;
     for (i = 0; i < 3; i++) {
@@ -73,6 +73,7 @@ void Detect_ResetBaseline(void)
     sus_ms = 0;
     calm_ms = 0;
     burst_ms = 0;
+    touch_peak = 0.0f;
     burst_peak = 0.0f;
     sus_fired = 0;
     calm_fired = 0;
@@ -84,12 +85,38 @@ uint8_t Detect_BaselineReady(void)
     return (uint8_t)(base_state == 2);
 }
 
+/* 丢样期间不能推定车辆仍在静止或连续移动。保留已完成的基线。 */
+void Detect_SampleLost(void)
+{
+    if (!Detect_BaselineReady()) {
+        Detect_ResetBaseline();
+        return;
+    }
+    still = 0;
+    sus_ms = calm_ms = 0;
+    sus_fired = calm_fired = 0;
+    burst_peak = 0.0f;
+    evt_flags = 0;
+}
+
+uint8_t Detect_IsMoving(void)
+{
+    return sus_fired;
+}
+
 void Detect_FeedSample(const float acc_mg[3], const float gyro_dps[3], uint32_t now_ms)
 {
     float amag, s = 0.0f, s2 = 0.0f, mean;
     uint32_t dt;
     uint8_t i;
     uint8_t over, is_still;
+
+    dt = now_ms - last_ms;
+    if (dt > DT_MAX_MS) {
+        Detect_SampleLost();
+        dt = IMU_PERIOD_MS;
+    }
+    last_ms = now_ms;
 
     /* |a| 及其 0.5 s 窗口方差 */
     amag = sqrtf(acc_mg[0] * acc_mg[0] + acc_mg[1] * acc_mg[1] + acc_mg[2] * acc_mg[2]);
@@ -110,7 +137,7 @@ void Detect_FeedSample(const float acc_mg[3], const float gyro_dps[3], uint32_t 
 
     /* 基线采集：方差超限说明车还在晃，丢弃已累计样本重新采集 */
     if (base_state == 1) {
-        if (var_n >= DET_VAR_WINDOW && var_val <= DET_BASE_VAR_THR) {
+        if (var_val <= DET_BASE_VAR_THR) {
             for (i = 0; i < 3; i++) {
                 base_acc_sum[i] += acc_mg[i];
                 base_gyro_sum[i] += gyro_dps[i];
@@ -126,7 +153,7 @@ void Detect_FeedSample(const float acc_mg[3], const float gyro_dps[3], uint32_t 
                              (int)a0[0], (int)a0[1], (int)a0[2],
                              (int)w0[0], (int)w0[1], (int)w0[2]);
             }
-        } else if (var_val > DET_BASE_VAR_THR) {
+        } else {
             base_n = 0;
             for (i = 0; i < 3; i++) {
                 base_acc_sum[i] = 0.0f;
@@ -139,7 +166,6 @@ void Detect_FeedSample(const float acc_mg[3], const float gyro_dps[3], uint32_t 
         da = 0.0f;
         dw = 0.0f;
         still = 0;
-        last_ms = now_ms;
         return;
     }
 
@@ -155,15 +181,6 @@ void Detect_FeedSample(const float acc_mg[3], const float gyro_dps[3], uint32_t 
     is_still = (uint8_t)((da < DET_STILL_MG) && (dw < DET_STILL_DPS));
     still = is_still;
 
-    dt = now_ms - last_ms;
-    last_ms = now_ms;
-    if (dt > DT_MAX_MS) {
-        dt = DT_MAX_MS;
-    }
-    if (dt == 0) {
-        dt = 1;
-    }
-
     /* 幅度 + 持续时间：达到 T_sus 判为疑似移动；短促而幅度大判为碰触 */
     if (over) {
         sus_ms += dt;
@@ -177,6 +194,7 @@ void Detect_FeedSample(const float acc_mg[3], const float gyro_dps[3], uint32_t 
         }
     } else {
         if (sus_ms > 0 && sus_ms < DET_TOUCH_MS && burst_peak > DET_TOUCH_MG) {
+            touch_peak = burst_peak;
             evt_flags |= DET_EVT_TOUCH;
         }
         sus_ms = 0;
@@ -209,9 +227,19 @@ uint8_t Detect_IsStill(void)
     return still;
 }
 
+uint32_t Detect_StillMs(void)
+{
+    return calm_ms;
+}
+
 uint32_t Detect_BurstMs(void)
 {
     return burst_ms;
+}
+
+float Detect_TouchPeak(void)
+{
+    return touch_peak;
 }
 
 float Detect_Da(void)
@@ -239,6 +267,17 @@ void Detect_RefReset(void)
     ref_lon_e7 = 0;
 }
 
+/* 在 ±180° 经线附近按最短经差展开，避免求均值时落到 0°。 */
+static int32_t wrap_lon(int64_t lon)
+{
+    if (lon > 1800000000LL) {
+        lon -= 3600000000LL;
+    } else if (lon < -1800000000LL) {
+        lon += 3600000000LL;
+    }
+    return (int32_t)lon;
+}
+
 void Detect_RefFeed(int32_t lat_e7, int32_t lon_e7)
 {
     char la[12], lo[12];
@@ -247,11 +286,14 @@ void Detect_RefFeed(int32_t lat_e7, int32_t lon_e7)
         return;
     }
     ref_lat_sum += lat_e7;
-    ref_lon_sum += lon_e7;
+    if (!ref_n) {
+        ref_lon_e7 = lon_e7;
+    }
+    ref_lon_sum += wrap_lon((int64_t)lon_e7 - ref_lon_e7);
     ref_n++;
     if (ref_n >= DET_REF_K) {
         ref_lat_e7 = (int32_t)(ref_lat_sum / ref_n);
-        ref_lon_e7 = (int32_t)(ref_lon_sum / ref_n);
+        ref_lon_e7 = wrap_lon(ref_lon_e7 + ref_lon_sum / ref_n);
         ref_ready = 1;
 
         GNSS_FormatCoord(ref_lat_e7, 0, la);
@@ -268,7 +310,7 @@ uint8_t Detect_RefReady(void)
 float Detect_Displacement(int32_t lat_e7, int32_t lon_e7)
 {
     float dlat = (float)(lat_e7 - ref_lat_e7) * M_PER_E7;
-    float dlon = (float)(lon_e7 - ref_lon_e7) * M_PER_E7;
+    float dlon = (float)wrap_lon((int64_t)lon_e7 - ref_lon_e7) * M_PER_E7;
     float c = cosf((float)ref_lat_e7 * RAD_PER_E7);
 
     return sqrtf(dlat * dlat + dlon * c * dlon * c);

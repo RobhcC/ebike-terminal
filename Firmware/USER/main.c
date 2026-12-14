@@ -31,6 +31,7 @@ uint32_t millis(void)
 
 int main(void)
 {
+    NVIC_PriorityGroupConfig(NVIC_PriorityGroup_4);
     SysTick_Init();
     Debug_Init();
     Key_Init();

@@ -11,10 +11,13 @@
 
 static uint8_t fb[OLED_PAGES][OLED_W];
 static uint8_t dirty;
+static uint8_t initialized;
+static uint32_t retry_ms;
 
 static const uint8_t init_seq[] = {
+    0x00,             /* 控制字节：后续为命令 */
     0xAE,             /* 关闭显示 */
-    0x20, 0x00,       /* 水平寻址模式 */
+    0x20, 0x02,       /* 页寻址，与 oled_write_page 的 B0..B7 命令一致 */
     0xB0,             /* 页地址 0 */
     0xC8,             /* COM 扫描方向 */
     0x00, 0x10,       /* 列地址 0 */
@@ -32,24 +35,7 @@ static const uint8_t init_seq[] = {
     0xAF              /* 开启显示 */
 };
 
-static void oled_send_cmds(const uint8_t *cmd, uint16_t n)
-{
-    uint8_t buf[16];
-    uint16_t sent = 0;
-
-    while (sent < n) {
-        uint16_t chunk = n - sent;
-        if (chunk > sizeof(buf) - 1) {
-            chunk = sizeof(buf) - 1;
-        }
-        buf[0] = 0x00;   /* 控制字节：命令 */
-        memcpy(&buf[1], &cmd[sent], chunk);
-        I2C_WriteBytes(OLED_I2C, OLED_I2C_ADDR, buf, chunk + 1);
-        sent += chunk;
-    }
-}
-
-static void oled_write_page(uint8_t page)
+static uint8_t oled_write_page(uint8_t page)
 {
     uint8_t cmd[4];
     uint8_t buf[OLED_W + 1];
@@ -58,11 +44,13 @@ static void oled_write_page(uint8_t page)
     cmd[1] = (uint8_t)(0xB0 | page);
     cmd[2] = 0x00;
     cmd[3] = 0x10;
-    I2C_WriteBytes(OLED_I2C, OLED_I2C_ADDR, cmd, 4);
+    if (I2C_WriteBytes(OLED_I2C, OLED_I2C_ADDR, cmd, 4)) {
+        return 1;
+    }
 
     buf[0] = 0x40;   /* 控制字节：数据 */
     memcpy(&buf[1], fb[page], OLED_W);
-    I2C_WriteBytes(OLED_I2C, OLED_I2C_ADDR, buf, OLED_W + 1);
+    return I2C_WriteBytes(OLED_I2C, OLED_I2C_ADDR, buf, OLED_W + 1);
 }
 
 static void set_pixel(uint8_t x, uint8_t y)
@@ -116,7 +104,7 @@ static void draw_zh(uint8_t x, uint8_t y, uint16_t code)
     for (r = 0; r < ROW_H; r++) {
         uint16_t bits = OLED_FontZh12x12[i][r];
         for (b = 0; b < 12; b++) {
-            if (bits & (uint16_t)(0x8000 >> b)) {
+            if (bits & (uint16_t)(0x0800 >> b)) {
                 set_pixel((uint8_t)(x + b), (uint8_t)(y + r));
             }
         }
@@ -126,7 +114,6 @@ static void draw_zh(uint8_t x, uint8_t y, uint16_t code)
 void OLED_Init(void)
 {
     GPIO_InitTypeDef g;
-    uint8_t p;
 
     RCC_APB2PeriphClockCmd(OLED_GPIO_CLK, ENABLE);
     g.GPIO_Pin = OLED_SCL_PIN | OLED_SDA_PIN;
@@ -135,13 +122,10 @@ void OLED_Init(void)
     GPIO_Init(OLED_GPIO_PORT, &g);
     I2C_BusInit(OLED_I2C, OLED_I2C_SPEED);
 
-    oled_send_cmds(init_seq, sizeof(init_seq));
-
     OLED_Clear();
-    for (p = 0; p < OLED_PAGES; p++) {
-        oled_write_page(p);
-    }
-    dirty = 0;
+    initialized = 0;
+    retry_ms = millis() - 1000UL;
+    OLED_RefreshStep();
 }
 
 void OLED_Clear(void)
@@ -185,9 +169,24 @@ void OLED_RefreshStep(void)
     if (dirty == 0) {
         return;
     }
+    if (!initialized) {
+        if (millis() - retry_ms < 1000UL) {
+            return;
+        }
+        retry_ms = millis();
+        if (I2C_WriteBytes(OLED_I2C, OLED_I2C_ADDR, init_seq, sizeof(init_seq))) {
+            return;
+        }
+        initialized = 1;
+        dirty = 0xFF;
+    }
     for (p = 0; p < OLED_PAGES; p++) {
         if (dirty & (uint8_t)(1 << p)) {
-            oled_write_page(p);
+            if (oled_write_page(p)) {
+                initialized = 0;
+                retry_ms = millis();
+                return;
+            }
             dirty &= (uint8_t)~(1 << p);
             return;   /* 每次只推一页 */
         }
